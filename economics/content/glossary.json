@@ -726,5 +726,469 @@
   "kz": "Қаржылық қауіпсіздік жастығы",
   "def": "Резерв на 3–6 месяцев расходов на непредвиденные случаи.",
   "topic": "personal"
+ },
+ {
+  "en": "CAPEX (Capital Expenditure)",
+  "ru": "Капитальные затраты (CAPEX)",
+  "kz": "Капиталдық шығындар (CAPEX)",
+  "def": "Деньги, которые компания тратит на долгосрочные активы: оборудование, здания, серверы. Пример: кофейня покупает кофемашину за 2 000 000 ₸ — это CAPEX.",
+  "topic": "advanced",
+  "def_en": "Money a company spends on long-lived assets such as equipment, buildings or servers. Example: a cafe buys a 2,000,000 ₸ coffee machine, which is CAPEX."
+ },
+ {
+  "en": "OPEX (Operating Expenditure)",
+  "ru": "Операционные расходы (OPEX)",
+  "kz": "Операциялық шығындар (OPEX)",
+  "def": "Регулярные расходы на повседневную работу бизнеса: зарплаты, аренда, реклама, интернет. Пример: аренда офиса 400 000 ₸ в месяц — это OPEX.",
+  "topic": "advanced",
+  "def_en": "Regular costs of running the business day to day: salaries, rent, ads, internet. Example: 400,000 ₸ monthly office rent is OPEX."
+ },
+ {
+  "en": "Venture Capital (VC)",
+  "ru": "Венчурный капитал",
+  "kz": "Венчурлық капитал",
+  "def": "Инвестиции в молодые рискованные компании с большим потенциалом роста в обмен на долю. Большинство стартапов не выживает, но один успех может окупить все потери фонда.",
+  "topic": "advanced",
+  "def_en": "Money invested in young, risky companies with high growth potential in exchange for a stake. Most startups fail, but one big winner can repay the fund's losses."
+ },
+ {
+  "en": "Angel Investor",
+  "ru": "Бизнес-ангел",
+  "kz": "Бизнес-ангел",
+  "def": "Частный человек, который вкладывает свои деньги в самый ранний стартап, часто до первых продаж. Обычно это бывший предприниматель, который ещё и помогает советами.",
+  "topic": "advanced",
+  "def_en": "A private individual who invests their own money in a very early startup, often before first sales. Usually a former founder who also gives advice."
+ },
+ {
+  "en": "Seed round",
+  "ru": "Посевной раунд (seed)",
+  "kz": "Seed раунды (бастапқы инвестиция)",
+  "def": "Первый серьёзный раунд инвестиций, на который стартап делает продукт и ищет первых клиентов. Пример: команда получает 50 млн ₸ за 10% компании.",
+  "topic": "advanced",
+  "def_en": "The first significant funding round, used to build the product and find first customers. Example: a team raises 50 million ₸ for 10% of the company."
+ },
+ {
+  "en": "Series A",
+  "ru": "Раунд серии A",
+  "kz": "A сериясы раунды",
+  "def": "Раунд для стартапа, у которого уже есть работающий продукт и первые стабильные доходы; деньги идут на масштабирование. Обычно в нём участвуют венчурные фонды.",
+  "topic": "advanced",
+  "def_en": "A round for a startup with a working product and first steady revenue; the money goes to scaling. Usually led by venture funds."
+ },
+ {
+  "en": "Series B",
+  "ru": "Раунд серии B",
+  "kz": "B сериясы раунды",
+  "def": "Раунд для компании, которая уже доказала спрос и хочет быстро вырасти: выйти на новые рынки, нанять много людей. Суммы заметно больше, чем в серии A.",
+  "topic": "advanced",
+  "def_en": "A round for a company that has proven demand and wants to grow fast: enter new markets, hire many people. Amounts are much larger than Series A."
+ },
+ {
+  "en": "Series C",
+  "ru": "Раунд серии C",
+  "kz": "C сериясы раунды",
+  "def": "Поздний раунд для уже успешной компании: деньги идут на покупку конкурентов, выход в другие страны или подготовку к IPO. Риск для инвесторов ниже, чем на ранних стадиях.",
+  "topic": "advanced",
+  "def_en": "A late round for an already successful company: money goes to acquiring competitors, entering other countries or preparing an IPO. Risk for investors is lower than at early stages."
+ },
+ {
+  "en": "Pre-money valuation",
+  "ru": "Оценка до инвестиций (pre-money)",
+  "kz": "Инвестицияға дейінгі баға (pre-money)",
+  "def": "Стоимость компании до того, как в неё пришли новые деньги. Пример: pre-money 90 млн ₸, и инвестор вкладывает 10 млн ₸.",
+  "topic": "advanced",
+  "def_en": "The value of a company before new money comes in. Example: pre-money of 90 million ₸, and an investor adds 10 million ₸."
+ },
+ {
+  "en": "Post-money valuation",
+  "ru": "Оценка после инвестиций (post-money)",
+  "kz": "Инвестициядан кейінгі баға (post-money)",
+  "def": "Стоимость компании после раунда: pre-money плюс вложенные деньги. Если pre-money 90 млн ₸ и вложили 10 млн ₸, post-money 100 млн ₸, а доля инвестора 10%.",
+  "topic": "advanced",
+  "def_en": "Company value after a round: pre-money plus the new money. If pre-money is 90 million ₸ and 10 million ₸ is invested, post-money is 100 million ₸ and the investor owns 10%."
+ },
+ {
+  "en": "Term sheet",
+  "ru": "Term sheet (протокол о намерениях)",
+  "kz": "Term sheet (ниет хаттамасы)",
+  "def": "Короткий документ с главными условиями сделки между стартапом и инвестором: оценка, доля, права инвестора. Он ещё не обязывает платить, но на нём строится итоговый договор.",
+  "topic": "advanced",
+  "def_en": "A short document listing the main terms of a deal between a startup and an investor: valuation, stake, investor rights. It is mostly non-binding but the final contract is built on it."
+ },
+ {
+  "en": "Cap table (Capitalization Table)",
+  "ru": "Таблица капитализации (cap table)",
+  "kz": "Капитализация кестесі (cap table)",
+  "def": "Таблица, где видно, кому и какая доля компании принадлежит: основателям, инвесторам, сотрудникам. Её обновляют после каждого раунда.",
+  "topic": "advanced",
+  "def_en": "A table showing who owns what share of a company: founders, investors, employees. It is updated after every round."
+ },
+ {
+  "en": "Dilution",
+  "ru": "Размытие доли",
+  "kz": "Үлестің сұйылуы (dilution)",
+  "def": "Уменьшение процента владения, когда компания выпускает новые акции. Пример: у основателя было 60%, после раунда осталось 48%, но компания стала дороже.",
+  "topic": "advanced",
+  "def_en": "A drop in ownership percentage when a company issues new shares. Example: a founder had 60%, after a round they hold 48%, but the company is worth more."
+ },
+ {
+  "en": "Equity (Company Ownership)",
+  "ru": "Доля в компании (эквити)",
+  "kz": "Компаниядағы үлес (equity)",
+  "def": "Часть собственности компании, выраженная в акциях или долях. Владелец equity получает право на часть прибыли и стоимости при продаже бизнеса.",
+  "topic": "advanced",
+  "def_en": "A part of company ownership expressed in shares or stakes. An equity holder is entitled to part of the profits and of the sale value of the business."
+ },
+ {
+  "en": "Convertible note",
+  "ru": "Конвертируемый заём",
+  "kz": "Айырбасталатын қарыз (convertible note)",
+  "def": "Заём, который в будущем превращается в акции компании вместо возврата денег, обычно со скидкой в следующем раунде. Позволяет быстро получить деньги без спора об оценке.",
+  "topic": "advanced",
+  "def_en": "A loan that later converts into company shares instead of being repaid in cash, usually at a discount in the next round. It gives quick money without arguing about valuation."
+ },
+ {
+  "en": "SAFE (Simple Agreement for Future Equity)",
+  "ru": "SAFE (простое соглашение о будущих акциях)",
+  "kz": "SAFE (болашақ акцияға жеңіл келісім)",
+  "def": "Договор, по которому инвестор даёт деньги сейчас и получит акции позже, в следующем раунде. В отличие от займа, это не долг и нет срока возврата.",
+  "topic": "advanced",
+  "def_en": "A contract where an investor gives money now and gets shares later, in the next round. Unlike a loan, it is not debt and has no repayment date."
+ },
+ {
+  "en": "Vesting",
+  "ru": "Вестинг",
+  "kz": "Вестинг (акцияларды кезең-кезеңімен беру)",
+  "def": "Постепенное получение акций основателями и сотрудниками за время работы, обычно 4 года. Если человек уйдёт раньше, часть акций он не получит.",
+  "topic": "advanced",
+  "def_en": "Gradual earning of shares by founders and employees over time, usually 4 years. If someone leaves early, they lose the unearned part."
+ },
+ {
+  "en": "Cliff",
+  "ru": "Клифф (испытательный срок вестинга)",
+  "kz": "Клифф (вестингтің сынақ мерзімі)",
+  "def": "Период в начале вестинга, обычно 1 год, до конца которого акции не передаются вообще. Если уйти раньше, акций не будет; после года сразу открывается первая часть.",
+  "topic": "advanced",
+  "def_en": "The initial period of vesting, usually 1 year, during which no shares are earned. Leave earlier and you get nothing; after a year the first chunk unlocks at once."
+ },
+ {
+  "en": "Burn rate",
+  "ru": "Скорость сжигания денег (burn rate)",
+  "kz": "Ақшаның жұмсалу жылдамдығы (burn rate)",
+  "def": "Сколько денег стартап тратит в месяц сверх того, что зарабатывает. Пример: расходы 5 млн ₸, доходы 1 млн ₸ — burn rate 4 млн ₸ в месяц.",
+  "topic": "advanced",
+  "def_en": "How much money a startup loses per month beyond what it earns. Example: costs 5 million ₸, revenue 1 million ₸ gives a burn rate of 4 million ₸ per month."
+ },
+ {
+  "en": "Runway",
+  "ru": "Запас хода (runway)",
+  "kz": "Қаржылық қор мерзімі (runway)",
+  "def": "Сколько месяцев компания проживёт на оставшихся деньгах при текущем burn rate. Пример: на счёте 24 млн ₸ и burn 4 млн ₸ — runway 6 месяцев.",
+  "topic": "advanced",
+  "def_en": "How many months a company can survive on its remaining cash at the current burn rate. Example: 24 million ₸ in the bank and 4 million ₸ burn gives 6 months of runway."
+ },
+ {
+  "en": "Unit economics",
+  "ru": "Юнит-экономика",
+  "kz": "Юнит-экономика",
+  "def": "Расчёт прибыли или убытка на одну единицу бизнеса: одного клиента, заказа или товара. Если на каждом заказе вы теряете деньги, рост только увеличит убытки.",
+  "topic": "advanced",
+  "def_en": "Calculation of profit or loss per single unit of the business: one customer, order or product. If you lose money on each order, growth only increases losses."
+ },
+ {
+  "en": "CAC (Customer Acquisition Cost)",
+  "ru": "Стоимость привлечения клиента (CAC)",
+  "kz": "Клиентті тарту құны (CAC)",
+  "def": "Сколько в среднем стоит привлечь одного нового покупателя: реклама плюс работа продавцов. Пример: потратили 300 000 ₸ на рекламу и получили 100 клиентов — CAC 3 000 ₸.",
+  "topic": "advanced",
+  "def_en": "The average cost of winning one new customer: ads plus sales effort. Example: spending 300,000 ₸ on ads for 100 customers gives a CAC of 3,000 ₸."
+ },
+ {
+  "en": "LTV (Lifetime Value)",
+  "ru": "Пожизненная ценность клиента (LTV)",
+  "kz": "Клиенттің өмірлік құндылығы (LTV)",
+  "def": "Сколько прибыли в сумме приносит один клиент за всё время, пока пользуется сервисом. Здоровый бизнес: LTV хотя бы в 3 раза больше CAC.",
+  "topic": "advanced",
+  "def_en": "The total profit one customer brings over the whole time they use a service. A healthy business has an LTV at least 3 times its CAC."
+ },
+ {
+  "en": "Churn",
+  "ru": "Отток клиентов (churn)",
+  "kz": "Клиенттердің кетуі (churn)",
+  "def": "Доля клиентов, которые перестали пользоваться сервисом за период. Пример: было 200 подписчиков, за месяц ушло 20 — churn 10%.",
+  "topic": "advanced",
+  "def_en": "The share of customers who stop using a service in a period. Example: 200 subscribers, 20 left in a month, so churn is 10%."
+ },
+ {
+  "en": "MRR (Monthly Recurring Revenue)",
+  "ru": "Ежемесячная регулярная выручка (MRR)",
+  "kz": "Айлық тұрақты түсім (MRR)",
+  "def": "Предсказуемый доход от подписок за месяц. Пример: 100 клиентов платят по 5 000 ₸ — MRR 500 000 ₸.",
+  "topic": "advanced",
+  "def_en": "Predictable subscription revenue per month. Example: 100 customers paying 5,000 ₸ each gives an MRR of 500,000 ₸."
+ },
+ {
+  "en": "ARR (Annual Recurring Revenue)",
+  "ru": "Годовая регулярная выручка (ARR)",
+  "kz": "Жылдық тұрақты түсім (ARR)",
+  "def": "Годовой аналог MRR: MRR, умноженный на 12. Пример: MRR 500 000 ₸ означает ARR 6 000 000 ₸.",
+  "topic": "advanced",
+  "def_en": "The yearly version of MRR: MRR multiplied by 12. Example: an MRR of 500,000 ₸ means an ARR of 6,000,000 ₸."
+ },
+ {
+  "en": "EBITDA (Earnings Before Interest, Taxes, Depreciation and Amortization)",
+  "ru": "EBITDA (прибыль до вычета процентов, налогов и амортизации)",
+  "kz": "EBITDA (пайыз, салық және амортизацияға дейінгі пайда)",
+  "def": "Показатель операционной прибыли без учёта процентов по долгам, налогов и износа оборудования. Им удобно сравнивать компании между собой.",
+  "topic": "advanced",
+  "def_en": "A measure of operating profit before interest on debt, taxes and equipment wear. It is handy for comparing companies with each other."
+ },
+ {
+  "en": "Free cash flow (FCF)",
+  "ru": "Свободный денежный поток (FCF)",
+  "kz": "Бос ақша ағыны (FCF)",
+  "def": "Деньги, которые остаются у компании после операционных расходов и капитальных затрат. Из них можно платить дивиденды, гасить долги или развиваться.",
+  "topic": "advanced",
+  "def_en": "Cash left in a company after operating costs and capital expenditure. It can be used for dividends, debt repayment or growth."
+ },
+ {
+  "en": "Gross margin",
+  "ru": "Валовая маржа",
+  "kz": "Жалпы маржа",
+  "def": "Доля выручки, остающаяся после прямых затрат на товар или услугу. Пример: продали за 1 000 ₸, себестоимость 600 ₸ — валовая маржа 40%.",
+  "topic": "advanced",
+  "def_en": "The share of revenue left after the direct cost of the product or service. Example: sold for 1,000 ₸ with a cost of 600 ₸ gives a gross margin of 40%."
+ },
+ {
+  "en": "Valuation",
+  "ru": "Оценка стоимости компании",
+  "kz": "Компания бағасы (valuation)",
+  "def": "Расчёт того, сколько стоит компания. У стартапов её часто определяют по потенциалу роста и сравнению с похожими компаниями, а не по прибыли.",
+  "topic": "advanced",
+  "def_en": "An estimate of how much a company is worth. For startups it is often based on growth potential and comparison with similar companies rather than profit."
+ },
+ {
+  "en": "Unicorn",
+  "ru": "Единорог",
+  "kz": "Единорог (бағасы $1 млрд-тан асатын стартап)",
+  "def": "Частный стартап, оценённый в 1 млрд долларов и больше. Такие компании редкость, поэтому и назвали мифическим животным.",
+  "topic": "advanced",
+  "def_en": "A private startup valued at 1 billion dollars or more. They are rare, hence the name of the mythical animal."
+ },
+ {
+  "en": "Exit",
+  "ru": "Выход из инвестиции (exit)",
+  "kz": "Инвестициядан шығу (exit)",
+  "def": "Момент, когда основатели и инвесторы превращают свои доли в деньги: через продажу компании или IPO. Для венчурного фонда это способ заработать.",
+  "topic": "advanced",
+  "def_en": "The moment founders and investors turn their stakes into cash: by selling the company or through an IPO. It is how a venture fund earns."
+ },
+ {
+  "en": "M&A (Mergers and Acquisitions)",
+  "ru": "Слияния и поглощения (M&A)",
+  "kz": "Бірігу және сіңіру (M&A)",
+  "def": "Сделки, когда компании объединяются или одна покупает другую. Пример: крупный банк покупает небольшой финтех-стартап ради его технологий.",
+  "topic": "advanced",
+  "def_en": "Deals where companies combine or one buys another. Example: a large bank buys a small fintech startup for its technology."
+ },
+ {
+  "en": "Due diligence",
+  "ru": "Должная проверка (due diligence)",
+  "kz": "Мұқият тексеру (due diligence)",
+  "def": "Проверка компании инвестором перед сделкой: финансы, договоры, юридические риски, команда. Это как осмотр машины и проверка документов перед покупкой.",
+  "topic": "advanced",
+  "def_en": "An investor's check of a company before a deal: finances, contracts, legal risks, team. Like inspecting a car and its papers before buying."
+ },
+ {
+  "en": "Pitch deck",
+  "ru": "Питч-дек (презентация для инвесторов)",
+  "kz": "Питч-дек (инвесторларға арналған презентация)",
+  "def": "Короткая презентация стартапа на 10–15 слайдов: проблема, решение, рынок, команда, финансы, сколько денег нужно. По ней инвестор решает, стоит ли встречаться.",
+  "topic": "advanced",
+  "def_en": "A short 10–15 slide startup presentation: problem, solution, market, team, financials, how much money is needed. The investor uses it to decide whether to meet."
+ },
+ {
+  "en": "Product-market fit (PMF)",
+  "ru": "Соответствие продукта рынку (PMF)",
+  "kz": "Өнімнің нарыққа сәйкестігі (product-market fit)",
+  "def": "Состояние, когда продукт действительно нужен достаточно большой группе клиентов: они сами возвращаются и рекомендуют его другим. До этого момента масштабироваться рано.",
+  "topic": "advanced",
+  "def_en": "The state when a product is truly needed by a large enough group of customers: they come back and recommend it on their own. Before this point it is too early to scale."
+ },
+ {
+  "en": "Bootstrapping",
+  "ru": "Бутстрэппинг (развитие на свои средства)",
+  "kz": "Бутстрэппинг (өз қаражатына дамыту)",
+  "def": "Запуск и рост бизнеса на личные сбережения и выручку без внешних инвесторов. Плюс: вся компания остаётся у основателя; минус: рост медленнее.",
+  "topic": "advanced",
+  "def_en": "Starting and growing a business on personal savings and revenue without outside investors. Upside: founders keep the whole company; downside: slower growth."
+ },
+ {
+  "en": "Accelerator",
+  "ru": "Акселератор",
+  "kz": "Акселератор",
+  "def": "Программа на 3–6 месяцев, где стартапы быстро развиваются с менталами и небольшим грантом или инвестицией, а в конце выступают перед инвесторами на Demo Day.",
+  "topic": "advanced",
+  "def_en": "A 3–6 month program where startups grow fast with mentors and a small grant or investment, ending with a Demo Day in front of investors."
+ },
+ {
+  "en": "Incubator",
+  "ru": "Инкубатор",
+  "kz": "Инкубатор",
+  "def": "Организация, которая помогает идее стать стартапом на самой ранней стадии: даёт рабочее место, консультации и контакты. Обычно работает дольше и мягче акселератора.",
+  "topic": "advanced",
+  "def_en": "An organization that helps an idea become a startup at the very earliest stage: workspace, advice and contacts. Usually longer and gentler than an accelerator."
+ },
+ {
+  "en": "Limited Partner (LP)",
+  "ru": "Лимитированный партнёр (LP)",
+  "kz": "Лимитті серіктес (LP)",
+  "def": "Инвестор венчурного или private equity фонда, который даёт деньги, но не управляет ими. Это пенсионные фонды, университеты, богатые семьи; их риск ограничен суммой вложения.",
+  "topic": "advanced",
+  "def_en": "An investor in a venture or private equity fund who provides money but does not manage it. These are pension funds, universities, wealthy families; their risk is limited to the amount invested."
+ },
+ {
+  "en": "General Partner (GP)",
+  "ru": "Генеральный партнёр (GP)",
+  "kz": "Бас серіктес (GP)",
+  "def": "Управляющий фонда: выбирает стартапы, ведёт сделки и отвечает за результат. Получает комиссию за управление и часть прибыли (carried interest).",
+  "topic": "advanced",
+  "def_en": "The fund manager: picks startups, runs deals and is responsible for results. Earns a management fee and a share of profits (carried interest)."
+ },
+ {
+  "en": "Carried interest (Carry)",
+  "ru": "Кэрри (доля управляющего в прибыли)",
+  "kz": "Кэрри (басқарушының пайдадағы үлесі)",
+  "def": "Часть прибыли фонда, обычно 20%, которую получает управляющий (GP) после того, как инвесторы вернули свои деньги. Это награда за успешные сделки.",
+  "topic": "advanced",
+  "def_en": "A share of the fund's profit, typically 20%, paid to the manager (GP) once investors have got their money back. A reward for successful deals."
+ },
+ {
+  "en": "Private equity (PE)",
+  "ru": "Прямые инвестиции (private equity)",
+  "kz": "Жеке капитал инвестициясы (private equity)",
+  "def": "Инвестиции в непубличные компании или выкуп публичных, чтобы улучшить бизнес и продать дороже. В отличие от венчура, фонды чаще покупают зрелые компании.",
+  "topic": "advanced",
+  "def_en": "Investing in private companies or buying out public ones to improve the business and sell it for more. Unlike venture, funds more often buy mature companies."
+ },
+ {
+  "en": "Hedge fund",
+  "ru": "Хедж-фонд",
+  "kz": "Хедж-қор",
+  "def": "Частный инвестиционный фонд для состоятельных клиентов, который использует сложные стратегии: короткие продажи, кредитное плечо, деривативы. Цель — зарабатывать и при падении рынка.",
+  "topic": "advanced",
+  "def_en": "A private investment fund for wealthy clients that uses complex strategies: short selling, leverage, derivatives. The goal is to earn even when the market falls."
+ },
+ {
+  "en": "Leverage",
+  "ru": "Финансовый рычаг (кредитное плечо)",
+  "kz": "Қаржылық тұтқа (кредиттік иық)",
+  "def": "Использование заёмных денег для увеличения вложений. Пример: у вас 100 000 ₸, вы занимаете ещё 100 000 ₸; рост на 10% даст 20 000 ₸ прибыли, но и убыток вырастет вдвое.",
+  "topic": "advanced",
+  "def_en": "Using borrowed money to increase an investment. Example: you have 100,000 ₸ and borrow another 100,000 ₸; a 10% rise gives 20,000 ₸ profit, but losses are doubled too."
+ },
+ {
+  "en": "ROE (Return on Equity)",
+  "ru": "Рентабельность собственного капитала (ROE)",
+  "kz": "Меншікті капитал рентабельділігі (ROE)",
+  "def": "Чистая прибыль, делённая на собственный капитал. Показывает, сколько прибыли компания зарабатывает на каждый тенге вложенных владельцами денег. ROE 15% — хороший результат.",
+  "topic": "advanced",
+  "def_en": "Net profit divided by shareholders' equity. It shows how much profit a company makes per tenge invested by owners. An ROE of 15% is a good result."
+ },
+ {
+  "en": "P/E ratio (Price-to-Earnings)",
+  "ru": "Коэффициент P/E (цена/прибыль)",
+  "kz": "P/E коэффициенті (баға/пайда)",
+  "def": "Цена акции, делённая на прибыль на одну акцию. P/E 20 значит, что инвесторы платят за акцию 20 годовых прибылей. Высокий P/E часто говорит об ожидании роста.",
+  "topic": "advanced",
+  "def_en": "Share price divided by earnings per share. A P/E of 20 means investors pay 20 years of current earnings for a share. A high P/E often signals expected growth."
+ },
+ {
+  "en": "Market maker",
+  "ru": "Маркетмейкер",
+  "kz": "Маркетмейкер",
+  "def": "Участник рынка, который постоянно выставляет цены покупки и продажи актива, чтобы его всегда можно было быстро купить или продать. Зарабатывает на разнице цен (спреде).",
+  "topic": "advanced",
+  "def_en": "A market participant who constantly quotes buy and sell prices so an asset can always be bought or sold quickly. Earns from the price gap (spread)."
+ },
+ {
+  "en": "Short selling",
+  "ru": "Короткая продажа (шорт)",
+  "kz": "Қысқа сату (шорт)",
+  "def": "Сделка на падение цены: трейдер берёт акции взаймы, продаёт их, а потом выкупает дешевле и возвращает. Риск велик, ведь цена может вырасти сколько угодно.",
+  "topic": "advanced",
+  "def_en": "A bet on a price fall: a trader borrows shares, sells them, then buys them back cheaper and returns them. Risky, because the price can rise without limit."
+ },
+ {
+  "en": "Derivatives",
+  "ru": "Деривативы (производные инструменты)",
+  "kz": "Дериваттар (туынды құралдар)",
+  "def": "Финансовые контракты, стоимость которых зависит от другого актива: акции, нефти, валюты. Это опционы, фьючерсы, свопы; их используют для защиты от риска и для спекуляций.",
+  "topic": "advanced",
+  "def_en": "Financial contracts whose value depends on another asset: stocks, oil, currency. These include options, futures and swaps; used to hedge risk and to speculate."
+ },
+ {
+  "en": "Option",
+  "ru": "Опцион",
+  "kz": "Опцион",
+  "def": "Контракт, дающий право, но не обязанность, купить или продать актив по заранее оговорённой цене до определённой даты. За это право платят премию.",
+  "topic": "advanced",
+  "def_en": "A contract giving the right, but not the obligation, to buy or sell an asset at a preset price by a certain date. You pay a premium for that right."
+ },
+ {
+  "en": "Futures",
+  "ru": "Фьючерс",
+  "kz": "Фьючерс",
+  "def": "Контракт на покупку или продажу актива в будущем по цене, зафиксированной сегодня. Пример: фермер продаёт пшеницу заранее по фиксированной цене, чтобы не бояться падения.",
+  "topic": "advanced",
+  "def_en": "A contract to buy or sell an asset in the future at a price fixed today. Example: a farmer sells wheat in advance at a set price to avoid a price drop."
+ },
+ {
+  "en": "Hedging",
+  "ru": "Хеджирование",
+  "kz": "Хеджирлеу (тәуекелден қорғану)",
+  "def": "Защита от риска с помощью противоположной сделки. Пример: экспортёр, получающий доллары, фиксирует курс заранее, чтобы падение доллара не лишило его прибыли.",
+  "topic": "advanced",
+  "def_en": "Protecting against risk with an offsetting deal. Example: an exporter receiving dollars locks in the rate in advance so a falling dollar does not wipe out profit."
+ },
+ {
+  "en": "Liquidation preference",
+  "ru": "Приоритет при ликвидации",
+  "kz": "Тарату кезіндегі басымдық (liquidation preference)",
+  "def": "Условие, по которому инвестор при продаже или закрытии компании получает свои деньги раньше остальных владельцев. Пример: инвестор вложил 10 млн ₸ и забирает их первым.",
+  "topic": "advanced",
+  "def_en": "A term under which an investor gets their money back before other owners when the company is sold or closed. Example: an investor put in 10 million ₸ and takes it out first."
+ },
+ {
+  "en": "Fundraising",
+  "ru": "Привлечение инвестиций (фандрайзинг)",
+  "kz": "Инвестиция тарту (фандрайзинг)",
+  "def": "Процесс поиска денег для компании у инвесторов: подготовка презентации, встречи, переговоры, подписание документов. Часто занимает 3–6 месяцев.",
+  "topic": "advanced",
+  "def_en": "The process of seeking money for a company from investors: preparing a deck, meetings, negotiation, signing. Often takes 3–6 months."
+ },
+ {
+  "en": "Scalability",
+  "ru": "Масштабируемость",
+  "kz": "Масштабталу қабілеті (scalability)",
+  "def": "Способность бизнеса быстро расти без такого же быстрого роста затрат. Приложение может обслужить миллион клиентов почти так же дёшево, как тысячу, а кофейня — нет.",
+  "topic": "advanced",
+  "def_en": "A business's ability to grow fast without costs growing as fast. An app can serve a million users almost as cheaply as a thousand; a cafe cannot."
+ },
+ {
+  "en": "Pivot",
+  "ru": "Пивот (смена направления)",
+  "kz": "Пивот (бағытты өзгерту)",
+  "def": "Резкое изменение идеи, продукта или аудитории стартапа, когда прежний план не работает. Многие известные компании начинали с совсем другого продукта.",
+  "topic": "advanced",
+  "def_en": "A sharp change of a startup's idea, product or audience when the old plan is not working. Many well-known companies started as something very different."
+ },
+ {
+  "en": "Venture debt",
+  "ru": "Венчурный долг (venture debt)",
+  "kz": "Венчурлық қарыз (venture debt)",
+  "def": "Заём для стартапа, который уже привлёк инвестиции от венчурных фондов. Не размывает долю основателей, но его нужно вернуть с процентами.",
+  "topic": "advanced",
+  "def_en": "A loan for a startup that has already raised money from venture funds. It does not dilute founders but must be repaid with interest."
  }
 ]

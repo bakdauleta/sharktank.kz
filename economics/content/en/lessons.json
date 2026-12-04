@@ -1,0 +1,878 @@
+[
+  {
+    "topic": "basics",
+    "title": "Economics Basics: Choice in a World of Limited Resources",
+    "summary": "Resources are scarce and wants are endless, so we always have to choose. The price of a choice is called opportunity cost, and it is exactly what most people forget to count. The production possibilities curve shows the ceiling: more of one good only at the expense of another.",
+    "sections": [
+      {
+        "heading": "Needs are unlimited, resources are not",
+        "text": "You want a new smartphone, a holiday trip to Almaty, sneakers and dinner at a cafe. Your wish list grows faster than your wallet. This is the central problem of economics: wants are practically unlimited, while resources are limited.\n\nEconomists identify four factors of production: labor (people and their skills), land (everything natural: oil, farmland, water), capital (machines, buildings, equipment) and entrepreneurship (the ability to bring it all together and take a risk). For example, a bakery in your neighborhood uses the baker's labor, flour and gas, an oven as capital, and the owner's idea as entrepreneurship. There are never enough resources for everything at once, so we must choose what to produce and for whom."
+      },
+      {
+        "heading": "Opportunity cost: what you lose when you choose",
+        "text": "Every choice takes something away. Opportunity cost is the value of the best alternative you gave up. It is not always measured in money.\n\nFor example, you have a free evening. You can tutor for 5,000 tenge, or you can study for an exam. If you choose the side job, your opportunity cost is the lost study hours. If you study, your opportunity cost is the 5,000 tenge you could have earned.\n\nThe same is true for a government. If the budget builds more schools, less money is left for roads. There are no free options: for every choice we pay by giving up something else. That is why it is useful to ask yourself: what am I giving up?"
+      },
+      {
+        "heading": "Production possibilities curve",
+        "text": "Imagine a country that produces only two goods: grain and laptops. The production possibilities curve (PPC) shows all the combinations that can be produced when resources are fully used and technology is unchanged.\n\nA point on the curve means efficient production. A point inside the curve means resources are idle, for example because of unemployment. A point beyond the curve is currently unattainable. If you want more laptops, you have to reduce grain output: that is the trade-off shown on the graph.\n\nThe curve usually bows outward from the origin because resources are not equally suited to producing different goods. Good farmland is better for grain than for factories. Technological progress or new resources shift the PPC outward, to the right and up: the country becomes richer."
+      },
+      {
+        "heading": "SharkLab breakdown",
+        "text": "Take a company that has announced it will invest 2 billion tenge in a new plant. The shark's first question: what did it give up for this? Dividends? Paying down debt? Another project with a 12 percent return? Open the report and find the capital expenditure line, then compare it with buybacks and dividends. Ask the founder straight out: what was the second-best option you rejected, and why? If the answer sounds like \"there were no other options,\" assume he never counted the opportunity cost."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Scarcity",
+        "def": "A situation where there are not enough resources to satisfy all wants."
+      },
+      {
+        "term": "Factors of production",
+        "def": "Labor, land, capital and entrepreneurship: the resources used to create goods."
+      },
+      {
+        "term": "Opportunity cost",
+        "def": "The value of the best alternative given up when making a choice."
+      },
+      {
+        "term": "Production possibilities curve (PPC)",
+        "def": "A graph of the maximum combinations of two goods when resources are fully used."
+      },
+      {
+        "term": "Productive efficiency",
+        "def": "Resources are fully used and output lies on the PPC."
+      },
+      {
+        "term": "Economic growth",
+        "def": "An increase in production possibilities: an outward shift of the PPC."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is the central economic problem?",
+        "options": [
+          "Unemployment",
+          "Limited resources and unlimited wants",
+          "High prices",
+          "The government's lack of money"
+        ],
+        "answer": 1,
+        "explain": "There are never enough resources to satisfy all wants, so we have to choose. The other options are merely consequences."
+      },
+      {
+        "q": "What counts as capital as a factor of production?",
+        "options": [
+          "Machines and equipment in a factory",
+          "Oil underground",
+          "A worker's knowledge",
+          "Money on a Kaspi card"
+        ],
+        "answer": 0,
+        "explain": "In economics, capital means produced means of production: machines, buildings, tools. Oil belongs to land, and knowledge belongs to labor."
+      },
+      {
+        "q": "You chose a 5,000-tenge side job instead of studying for an exam. What is the opportunity cost?",
+        "options": [
+          "The lost study time",
+          "5,000 tenge",
+          "Zero, because you earned money",
+          "Fatigue"
+        ],
+        "answer": 0,
+        "explain": "Opportunity cost is the best alternative given up. You chose the side job, so you lost the study time."
+      },
+      {
+        "q": "What does a point inside the PPC mean?",
+        "options": [
+          "Technology has improved",
+          "The country has achieved the impossible",
+          "Resources are not fully used",
+          "Production is as efficient as possible"
+        ],
+        "answer": 2,
+        "explain": "Points inside the curve mean resources are not fully used, for example because of unemployment or idle factories."
+      },
+      {
+        "q": "What would shift the PPC to the right and up?",
+        "options": [
+          "Lower taxes on goods",
+          "Rising unemployment",
+          "The arrival of new technology",
+          "Rising prices"
+        ],
+        "answer": 2,
+        "explain": "New technology allows more to be produced with the same resources, which expands production possibilities."
+      }
+    ]
+  },
+  {
+    "topic": "supply-demand",
+    "title": "Supply and Demand: How a Price Is Born",
+    "summary": "Price is born where demand meets supply, not in the seller's head. The law of demand is simple: higher price means fewer purchases. Elasticity shows how strongly, and it determines whether a business can raise its price without losing customers.",
+    "sections": [
+      {
+        "heading": "The law of demand and the law of supply",
+        "text": "The higher the price, the fewer people are willing to buy a good: this is the law of demand. If strawberries at the market go up from 2,000 to 4,000 tenge per kilogram, you will buy less or skip them altogether. The demand curve slopes downward.\n\nSellers, on the other hand, gain from selling at a higher price, and the higher the price, the more goods they put on the market. This is the law of supply, and its curve slopes upward.\n\nDemand changes not only because of price. Incomes, fashion, prices of substitutes (for example, tea and coffee), buyers' expectations and the number of buyers all matter. Such factors shift the whole curve, while a change in price moves us along it. It is important not to confuse the two."
+      },
+      {
+        "heading": "Equilibrium: where buyers and sellers meet",
+        "text": "The equilibrium price is the price at which the quantity buyers want to buy equals the quantity sellers want to sell. On the graph, it is the point where the demand and supply curves intersect.\n\nIf the price is above equilibrium, a surplus appears: sellers cannot sell everything and have to cut the price. If it is below, a shortage appears: buyers are ready to pay more, and the price rises. For example, in watermelon season supply is huge and the price falls. Out of season, supply is small and the price is higher.\n\nWhen demand rises and supply stays the same, both price and quantity rise. When supply falls, for example because of a poor harvest, the price rises and the quantity falls. The market adjusts itself until it finds a balance."
+      },
+      {
+        "heading": "Elasticity: how sensitive demand is",
+        "text": "Price elasticity of demand shows by how many percent demand changes when the price changes by 1 percent. The formula: Ed = (%ΔQ) / (%ΔP).\n\nIf the absolute value of Ed is greater than 1, demand is elastic: people react strongly to price. This is typical for goods that are easy to replace or can be done without, for example cafes and entertainment. If it is less than 1, demand is inelastic: bread, medicine and gasoline are always needed, and even when the price rises they are bought in almost the same amounts.\n\nFor example, the price of coffee rose by 10 percent and sales fell by 20. Then Ed equals 2, so demand is elastic. For a seller this means that raising the price will reduce revenue, and for the government it means that a tax on such a good will cut sales more sharply."
+      },
+      {
+        "heading": "SharkLab breakdown",
+        "text": "A company writes in its report: we raised prices by 10 percent and revenue grew. The shark does not applaud, but calculates. If sales volume fell by 3 percent, demand is inelastic, and that is brand strength. If it fell by 15, revenue would have dropped, and the growth is painted by inflation. Find price and volume separately in the report. Ask the founder an uncomfortable question: what happens to your customers if a competitor cuts its price by 20 percent tomorrow? A confident \"nothing\" without numbers is not accepted."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Law of demand",
+        "def": "When price rises, quantity demanded falls; when price falls, it rises."
+      },
+      {
+        "term": "Law of supply",
+        "def": "When price rises, quantity supplied rises."
+      },
+      {
+        "term": "Equilibrium price",
+        "def": "The price at which quantity demanded equals quantity supplied."
+      },
+      {
+        "term": "Shortage",
+        "def": "Quantity demanded exceeds quantity supplied at a given price."
+      },
+      {
+        "term": "Surplus (excess supply)",
+        "def": "Quantity supplied exceeds quantity demanded at a given price."
+      },
+      {
+        "term": "Price elasticity of demand",
+        "def": "A measure of how quantity demanded responds to a change in price."
+      },
+      {
+        "term": "Substitute goods",
+        "def": "Goods that can be used in place of each other, for example tea and coffee."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "According to the law of demand, what happens if the price of a good rises?",
+        "options": [
+          "Demand will not change",
+          "Buyers' supply will rise",
+          "Quantity demanded will rise",
+          "Quantity demanded will fall"
+        ],
+        "answer": 3,
+        "explain": "Law of demand: the higher the price, the smaller the quantity people are willing to buy."
+      },
+      {
+        "q": "What shifts the whole demand curve to the right?",
+        "options": [
+          "A rise in buyers' incomes for a normal good",
+          "A tax cut for firms",
+          "An increase in supply",
+          "A fall in the price of the good itself"
+        ],
+        "answer": 0,
+        "explain": "A rise in income increases willingness to buy at any price, so the curve shifts to the right. A change in the good's own price only moves the point along the curve."
+      },
+      {
+        "q": "What will happen in the market if the price is above equilibrium?",
+        "options": [
+          "Demand will disappear",
+          "A shortage",
+          "The market is in equilibrium",
+          "A surplus of goods"
+        ],
+        "answer": 3,
+        "explain": "At a high price, people buy less than is offered, a surplus appears, and the price starts to fall."
+      },
+      {
+        "q": "The price rose by 5 percent and demand fell by 15. What is the absolute value of elasticity, and what kind of demand is it?",
+        "options": [
+          "0.33, inelastic",
+          "3, inelastic",
+          "3, elastic",
+          "0.33, elastic"
+        ],
+        "answer": 2,
+        "explain": "Ed = 15 / 5 = 3. The value is greater than 1, so demand is elastic."
+      },
+      {
+        "q": "Which good most likely has inelastic demand?",
+        "options": [
+          "Bread",
+          "A resort vacation",
+          "Expensive sneakers",
+          "Trips to the cinema"
+        ],
+        "answer": 0,
+        "explain": "Bread is a necessity with no close substitutes, so it is bought almost regardless of price."
+      }
+    ]
+  },
+  {
+    "topic": "firm",
+    "title": "The Firm: Costs, Revenue and Profit",
+    "summary": "A firm lives not on revenue but on profit: revenue minus all costs, both explicit and implicit. Fixed payments hit no matter what, while variable costs grow with output. The decision of how much to produce is made at the margin: marginal revenue against marginal cost.",
+    "sections": [
+      {
+        "heading": "Revenue, costs and profit",
+        "text": "Imagine you have opened a small coffee shop near a school. In a month you sold 600,000 tenge worth of coffee: this is revenue, that is, price multiplied by quantity sold. But you spent money on rent, beans, the barista's salary and electricity: these are costs.\n\nProfit equals revenue minus costs. If revenue is 600,000 and costs are 450,000, profit is 150,000 tenge. If costs exceed revenue, the firm makes a loss.\n\nEconomists distinguish accounting profit, which counts only actual payments, from economic profit, which also counts forgone opportunities. Economic profit is what shows whether it was worth opening the business at all, or whether it would have been better to take a job as an employee."
+      },
+      {
+        "heading": "Explicit and implicit, fixed and variable costs",
+        "text": "Explicit costs are actual payments: rent, salaries, raw materials. Implicit costs are what you could have earned otherwise. For example, if you left a job paying 300,000 tenge to run your own coffee shop, that 300,000 is your implicit cost.\n\nAnother division: fixed costs do not depend on the level of output (rent is paid even if you have not sold a single cup), while variable costs grow with output (beans, cups). Fixed plus variable costs equal total cost.\n\nAverage cost is total cost divided by the quantity of output. As output grows, fixed costs are spread over more units, and average cost first falls. This is called economies of scale."
+      },
+      {
+        "heading": "How much to produce: the marginal approach",
+        "text": "Marginal cost is the additional cost of producing one more unit of a good. Marginal revenue is the additional income from selling that unit.\n\nThe rule is simple: keep producing as long as marginal revenue is at least marginal cost. For example, one more cup of coffee brings in 1,000 tenge and costs 400 tenge to make. Selling it pays off. But if serving extra customers means hiring another worker at a high wage, marginal cost may rise above the price, and expanding is no longer worthwhile.\n\nThis logic helps a firm avoid chasing volume for the sake of volume. Maximum profit is reached where marginal revenue equals marginal cost, not where sales are highest."
+      },
+      {
+        "heading": "SharkLab breakdown",
+        "text": "A founder brags about revenue of 50 million tenge a month. The shark looks further: what is the margin after variable costs, and how much are the fixed costs? Suppose rent and salaries eat up 30 million, and 40 percent is left on each sale. Then the break-even point is 75 million, and the company is in the red, however nice the growth sounds. Ask: how much does it cost to sell one more unit, and when will that number start to rise? And show me the unit economics, not a presentation."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Revenue",
+        "def": "A firm's income from sales: price multiplied by quantity."
+      },
+      {
+        "term": "Costs",
+        "def": "A firm's expenses on producing and selling its output."
+      },
+      {
+        "term": "Profit",
+        "def": "The difference between revenue and costs."
+      },
+      {
+        "term": "Fixed costs",
+        "def": "Costs that do not depend on the level of output, for example rent."
+      },
+      {
+        "term": "Variable costs",
+        "def": "Costs that grow with the level of output, for example raw materials."
+      },
+      {
+        "term": "Implicit costs",
+        "def": "Forgone income from the alternative use of the owner's resources."
+      },
+      {
+        "term": "Marginal cost",
+        "def": "The additional cost of producing one more unit."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A firm's revenue is 800,000 tenge and its costs are 650,000. What is the profit?",
+        "options": [
+          "800,000",
+          "1,450,000",
+          "150,000",
+          "650,000"
+        ],
+        "answer": 2,
+        "explain": "Profit = revenue minus costs = 800,000 − 650,000 = 150,000 tenge."
+      },
+      {
+        "q": "Which of the following is a fixed cost for a coffee shop?",
+        "options": [
+          "Piece-rate pay for couriers",
+          "Cups",
+          "Rent for the premises",
+          "Coffee beans"
+        ],
+        "answer": 2,
+        "explain": "Rent does not depend on the number of cups sold, so it is a fixed cost."
+      },
+      {
+        "q": "What are implicit costs?",
+        "options": [
+          "Costs the accountant does not know about because they do not exist",
+          "Hidden payments to suppliers",
+          "Taxes that were not paid",
+          "Forgone income from the best alternative use of resources"
+        ],
+        "answer": 3,
+        "explain": "Implicit costs are the opportunity cost of one's own resources, for example the salary the entrepreneur gave up."
+      },
+      {
+        "q": "When does it pay for a firm to increase output?",
+        "options": [
+          "As long as the number of employees is rising",
+          "As long as fixed costs have not changed",
+          "As long as marginal revenue is at least marginal cost",
+          "Always, as long as there is demand"
+        ],
+        "answer": 2,
+        "explain": "As long as an additional unit brings in at least as much as it costs to produce, profit does not decrease."
+      },
+      {
+        "q": "Why do average costs often fall at first as output grows?",
+        "options": [
+          "Fixed costs are spread over more units",
+          "Workers work for free",
+          "The firm pays less tax",
+          "Raw material prices always fall"
+        ],
+        "answer": 0,
+        "explain": "Fixed costs are divided among ever more output, so each unit bears less. This is economies of scale."
+      }
+    ]
+  },
+  {
+    "topic": "markets",
+    "title": "Market Structures: From Competition to Monopoly",
+    "summary": "Perfect competition, monopolistic competition, oligopoly and monopoly differ in the number of players and the height of barriers to entry. The structure determines who sets the price: the market or the firm itself. The fewer the competitors, the more power the seller has and the more closely the regulator watches.",
+    "sections": [
+      {
+        "heading": "Perfect and monopolistic competition",
+        "text": "Perfect competition is a market where many small sellers trade an identical good and buyers know prices well. The best example is vegetables at the bazaar: potatoes from different sellers are almost identical, and no one can raise the price noticeably above the market level, or buyers will walk to the neighbor. The firm here is a price taker.\n\nMonopolistic competition means many sellers, but with differentiated products: cafes, barbershops, clothing stores. Each tries to stand out through its brand, interior and service, and so has a little power over price. Entry into such a market is easy, but you have to come up with how you are different. Advertising and reputation play a big role here."
+      },
+      {
+        "heading": "Oligopoly: a few big players",
+        "text": "An oligopoly is a market dominated by a few large firms. For example, only a few operators work in the country's mobile market, and in banking a large share belongs to the few biggest banks. Entering such a market is hard: you need huge investment, licenses and a network.\n\nThe main feature is interdependence. If one operator cuts its tariff prices, the others have to respond or they will lose customers. So the firms watch each other and sometimes keep a tacit understanding on prices. Such collusion (a cartel) is prohibited by law because it harms buyers. The behavior of players in these situations is studied by game theory, for example the famous prisoner's dilemma."
+      },
+      {
+        "heading": "Monopoly and protecting competition",
+        "text": "A monopoly is a market with a single seller and no close substitutes. A monopoly arises from barriers to entry: licenses, patents, enormous costs, control of a resource. A natural monopoly arises where it is cheaper for one firm to serve everyone, for example in electricity transmission through grids or water supply.\n\nA monopolist can restrict output and raise the price above what it would be under competition. Buyers pay more and get less, and society loses out.\n\nThat is why the state regulates such markets: it monitors the prices of natural monopolies and prohibits unfair competition and cartels. In Kazakhstan this is handled by the authorized competition protection agency. The aim of regulation is for the buyer to have a choice and for prices to reflect real costs."
+      },
+      {
+        "heading": "SharkLab breakdown",
+        "text": "We examine a company that says it has a huge market. The shark checks something else: how many players hold 80 percent of this market, and who could walk in tomorrow? If three players split the revenue and a license costs billions, this is an oligopoly with a high fence, and the margin may be fat. Find the market share in the report and its trend over three years. Question for the founder: what stops a competitor with money from copying you in six months? The word \"technology\" without a barrier to entry is not an answer. And separately: is there a risk of claims from the antimonopoly authority?"
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Perfect competition",
+        "def": "A market with many sellers of a homogeneous good, where no one influences the price."
+      },
+      {
+        "term": "Monopolistic competition",
+        "def": "Many sellers with differentiated products and easy entry into the market."
+      },
+      {
+        "term": "Oligopoly",
+        "def": "A market with a small number of large firms that depend on each other."
+      },
+      {
+        "term": "Monopoly",
+        "def": "A single seller of a good with no close substitutes."
+      },
+      {
+        "term": "Barriers to entry",
+        "def": "Obstacles to the appearance of new firms: licenses, patents, high costs."
+      },
+      {
+        "term": "Cartel",
+        "def": "An agreement among firms on prices or quantities that undermines competition."
+      },
+      {
+        "term": "Natural monopoly",
+        "def": "An industry where one firm serves the market at the lowest cost."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which market is closest to perfect competition?",
+        "options": [
+          "Mobile communications",
+          "Selling potatoes at the bazaar",
+          "Railways",
+          "Smartphone manufacturing"
+        ],
+        "answer": 1,
+        "explain": "At the bazaar there are many sellers of almost identical goods, and none can noticeably influence the price."
+      },
+      {
+        "q": "What is characteristic of an oligopoly?",
+        "options": [
+          "A single seller",
+          "No barriers to entry",
+          "Many identical firms",
+          "Interdependence among a few large firms"
+        ],
+        "answer": 3,
+        "explain": "In an oligopoly, one firm's decisions noticeably affect the others, so they watch each other closely."
+      },
+      {
+        "q": "What are barriers to entry?",
+        "options": [
+          "Discounts for regular customers",
+          "Taxes on buyers",
+          "Obstacles for new firms entering a market",
+          "Customs duties on exports"
+        ],
+        "answer": 2,
+        "explain": "Barriers to entry, such as licenses, patents or huge start-up costs, prevent new competitors from appearing."
+      },
+      {
+        "q": "Why does the state prohibit cartels?",
+        "options": [
+          "They lower prices",
+          "They lower taxes",
+          "They increase the number of sellers",
+          "They restrict competition and harm buyers"
+        ],
+        "answer": 3,
+        "explain": "By agreeing on prices, firms keep them above the competitive level, and buyers pay more."
+      },
+      {
+        "q": "What is an example of a natural monopoly?",
+        "options": [
+          "A car wash",
+          "Electricity transmission through the main grids",
+          "An online clothing store",
+          "A coffee shop chain"
+        ],
+        "answer": 1,
+        "explain": "Building several parallel networks is not worthwhile, so service by one firm is cheaper, but the state regulates its prices."
+      }
+    ]
+  },
+  {
+    "topic": "money-banks",
+    "title": "Money and Banks: Inflation, Interest, Deposits and Loans",
+    "summary": "Money is needed for exchange, accounting and saving, and inflation quietly eats away the last of these. Banks turn other people's savings into loans and earn on the spread. Compound interest makes time your main asset: the earlier you start, the stronger the effect.",
+    "sections": [
+      {
+        "heading": "Functions of money and inflation",
+        "text": "Money is needed for four things: it is a medium of exchange (you pay by card in a store instead of swapping your phone for boots), a unit of account (prices in tenge), a store of value and a means of payment.\n\nInflation is a rise in the general price level, because of which the same tenge buys less. For example, if bread cost 150 tenge and a year later costs 165, inflation for that good is 10 percent. The real picture is shown by the consumer price index (CPI).\n\nInflation is called a hidden tax on savings: money under the pillow loses purchasing power. That is why it is important to compare a deposit's return with inflation: if the bank pays less than prices are rising, you are actually losing."
+      },
+      {
+        "heading": "Simple and compound interest",
+        "text": "Simple interest is calculated only on the original amount. The formula: S = P · (1 + r · t). For example, you put 100,000 tenge at 10 percent a year for 3 years. Each year adds 10,000, for a total of 130,000.\n\nCompound interest is calculated on the amount together with the interest already accrued. The formula: S = P · (1 + r)^t. In our example: 100,000 · 1.1^3 = 133,100 tenge. The difference seems small, but over long periods it grows sharply: interest starts earning its own interest.\n\nSo when comparing deposits, look at the compounding frequency (monthly, quarterly) and at the effective rate, not just the attractive number in the ad. Loans, unfortunately, also charge interest on interest."
+      },
+      {
+        "heading": "How banks work and the National Bank's rate",
+        "text": "A bank accepts deposits at one interest rate and issues loans at a higher one. The difference is its income, from which it pays salaries and covers risks. The bank is required to keep part of the money in reserve, so it cannot lend out everything at once.\n\nThe key tool of the National Bank of Kazakhstan is the base rate. It sets the benchmark for all other rates in the economy. When the base rate rises, loans and deposits become more expensive, people borrow less and save more, and inflation slows. When the rate falls, the opposite happens.\n\nWhen taking out a loan, for example at Kaspi, look at the effective rate and the total overpayment, not just the monthly payment. It only makes sense to borrow if you understand how you will repay. Deposits in second-tier banks are guaranteed by the state deposit guarantee system within the established limits."
+      },
+      {
+        "heading": "SharkLab breakdown",
+        "text": "Hypothetical example: the National Bank of Kazakhstan has kept the base rate at 15.5 percent (the figures are for illustration; check the actual rate at nationalbank.kz). The shark does not read the headline but compares the rate with inflation. If inflation is 9 percent, the real rate is about 6.5, and money is expensive. Look at what is written about inflation expectations and what will happen to the rate next. Then check the deposit: what is the effective yield after compounding, and is it not below inflation? The bank promises 12 percent with inflation at 11? You have earned almost nothing; this is called money illusion."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Inflation",
+        "def": "A rise in the general price level and a decline in the purchasing power of money."
+      },
+      {
+        "term": "Simple interest",
+        "def": "Interest calculated only on the original amount."
+      },
+      {
+        "term": "Compound interest",
+        "def": "Interest calculated on the amount together with previously accrued interest."
+      },
+      {
+        "term": "Deposit",
+        "def": "Money placed in a bank at interest."
+      },
+      {
+        "term": "Loan",
+        "def": "Money borrowed from a bank with an obligation to repay it with interest."
+      },
+      {
+        "term": "Base rate",
+        "def": "The National Bank's key rate, setting the benchmark for the cost of money."
+      },
+      {
+        "term": "Capitalization",
+        "def": "Adding accrued interest to the deposit balance."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is inflation?",
+        "options": [
+          "A rise in the dollar exchange rate",
+          "A rise in salaries",
+          "A rise in the general price level",
+          "An increase in the number of banks"
+        ],
+        "answer": 2,
+        "explain": "Inflation is a sustained rise in the general price level, because of which money buys less."
+      },
+      {
+        "q": "You invested 100,000 tenge at 10 percent a year for 2 years with simple interest. How much will you have at the end?",
+        "options": [
+          "120,000",
+          "110,000",
+          "200,000",
+          "121,000"
+        ],
+        "answer": 0,
+        "explain": "S = 100,000 · (1 + 0.1 · 2) = 120,000. Interest is accrued each year only on the original amount."
+      },
+      {
+        "q": "The same deposit with compound interest after 2 years will be:",
+        "options": [
+          "130,000",
+          "121,000",
+          "110,000",
+          "120,000"
+        ],
+        "answer": 1,
+        "explain": "S = 100,000 · 1.1² = 121,000 tenge. In the second year, interest is also earned on the 10,000 already earned."
+      },
+      {
+        "q": "What usually happens when the National Bank's base rate rises?",
+        "options": [
+          "Prices necessarily rise",
+          "Loans become cheaper",
+          "Banks close",
+          "Loans and deposits become more expensive, and inflation slows"
+        ],
+        "answer": 3,
+        "explain": "A high rate makes borrowing more expensive and saving more rewarding, so demand falls and price growth slows."
+      },
+      {
+        "q": "A deposit pays 8 percent a year and inflation is 10 percent. What does this mean?",
+        "options": [
+          "The money has kept its value",
+          "The real return is negative",
+          "The real return is 18 percent",
+          "Inflation does not affect the deposit"
+        ],
+        "answer": 1,
+        "explain": "Prices are rising faster than the deposit's income, so the purchasing power of the money falls: the real return is about minus 2 percent."
+      }
+    ]
+  },
+  {
+    "topic": "macro",
+    "title": "Macroeconomics: GDP, Unemployment, Inflation and Government Policy",
+    "summary": "Macroeconomics looks at a country as a whole: GDP, unemployment, inflation. The government acts on the economy through taxes and spending, and the central bank through interest rates and money. The figures must be read together, because it is easy to be fooled by any one of them.",
+    "sections": [
+      {
+        "heading": "GDP: how much a country produces",
+        "text": "Gross domestic product (GDP) is the market value of all final goods and services produced in a country in a year. The word \"final\" matters: flour that goes into bread is not counted a second time.\n\nGDP can be calculated by expenditure: GDP = C + I + G + NX. Here C is household consumption, I is business investment, G is government spending, and NX is net exports (exports minus imports).\n\nNominal GDP is measured in current prices, while real GDP is adjusted for inflation. If nominal GDP grew by 12 percent and prices by 8, real growth is about 4 percent. It is real GDP that shows whether there are actually more goods. GDP per capita helps compare countries' living standards, although it does not show inequality."
+      },
+      {
+        "heading": "Unemployment and inflation",
+        "text": "The unemployment rate is the share of the unemployed in the labor force. A person is counted as unemployed if they have no job but are actively looking for one and ready to start. A student or a pensioner who is not looking for work is not part of the labor force.\n\nThere are three types of unemployment: frictional (a person has changed jobs and is looking for a new one), structural (their profession is no longer needed, for example because of new technology) and cyclical (in a crisis companies cut staff). A small amount of unemployment is considered normal, but cyclical unemployment is a sign of trouble.\n\nWe have already met inflation: it can come from excess demand (a lot of money, few goods) and from rising costs (raw materials and energy become more expensive). Countries usually aim to keep inflation low and predictable, since sharp price jumps make it hard for both family budgets and businesses to plan."
+      },
+      {
+        "heading": "Fiscal and monetary policy",
+        "text": "The state manages the economy with two sets of tools. Fiscal policy is taxes and government spending. In a crisis the government can increase spending or cut taxes to support demand. When the economy overheats, it does the opposite and holds spending back. If spending exceeds revenue, a budget deficit arises, which is financed by borrowing.\n\nMonetary policy is the management of money and interest rates, carried out by the central bank, in Kazakhstan the National Bank. The main tool is the base rate. By raising it, the National Bank cools demand and lowers inflation; by lowering it, it supports lending and economic growth. The National Bank also acts through reserve requirements and open market operations.\n\nThe goals of both policies are shared: stable growth, low unemployment and moderate inflation. But it is hard to achieve everything at once, and a trade-off has to be made."
+      },
+      {
+        "heading": "SharkLab breakdown",
+        "text": "Hypothetical example: GDP grew by 4 percent. The shark immediately asks whether it is real growth or nominal. With inflation at 9 percent, a nominal 4 can mean a contraction. Next, look at what exactly is growing: consumption, investment or oil. Check unemployment together with real wages. And ask yourself: what policy will this push? Price growth above target usually means a tight rate, and that hits loans and companies with a lot of debt. Write your conclusions in the club note, with numbers."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "GDP",
+        "def": "The value of all final goods and services produced in a country over a period."
+      },
+      {
+        "term": "Real GDP",
+        "def": "GDP adjusted for inflation."
+      },
+      {
+        "term": "Unemployment rate",
+        "def": "The share of the unemployed in the labor force."
+      },
+      {
+        "term": "Cyclical unemployment",
+        "def": "Unemployment caused by a downturn in the economy."
+      },
+      {
+        "term": "Fiscal policy",
+        "def": "Taxes and government spending as a tool for regulating the economy."
+      },
+      {
+        "term": "Monetary policy",
+        "def": "Management of the money supply and interest rates by the central bank."
+      },
+      {
+        "term": "Budget deficit",
+        "def": "Government spending in excess of revenue."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What does GDP include?",
+        "options": [
+          "Only government spending",
+          "The market value of final goods and services produced in a country in a year",
+          "Only exports",
+          "All transactions, including resale of used items"
+        ],
+        "answer": 1,
+        "explain": "GDP counts only final goods and services produced within the country over the period, without double counting."
+      },
+      {
+        "q": "Which of the following is part of the expenditure formula for GDP?",
+        "options": [
+          "C, I, G, NX",
+          "Only C and G",
+          "Deposits and loans",
+          "Taxes and subsidies"
+        ],
+        "answer": 0,
+        "explain": "GDP = consumption + investment + government spending + net exports."
+      },
+      {
+        "q": "Nominal GDP grew by 10 percent and inflation was 6. What can we say?",
+        "options": [
+          "Real growth is about 4 percent",
+          "Real growth is 16 percent",
+          "Real GDP fell",
+          "Growth was 0"
+        ],
+        "answer": 0,
+        "explain": "Real growth is approximately nominal growth minus inflation: 10 − 6 = 4 percent."
+      },
+      {
+        "q": "A programmer lost his job because his technology became obsolete. What kind of unemployment is this?",
+        "options": [
+          "Cyclical",
+          "Structural",
+          "Seasonal",
+          "Frictional"
+        ],
+        "answer": 1,
+        "explain": "Structural unemployment arises when a worker's skills stop matching market demand."
+      },
+      {
+        "q": "What does the National Bank do when it raises the base rate?",
+        "options": [
+          "Conducts monetary policy, holding back demand and inflation",
+          "Conducts fiscal policy",
+          "Increases taxes",
+          "Reduces government spending"
+        ],
+        "answer": 0,
+        "explain": "Changing the rate is a tool of monetary policy. A high rate cools lending and demand."
+      }
+    ]
+  },
+  {
+    "topic": "trade",
+    "title": "International Trade and the Exchange Rate",
+    "summary": "Countries trade because each is strong at something different: this is comparative advantage. The exchange rate links the prices of different markets and hits importers, exporters and your own wallet. Tariffs protect some people and make life more expensive for others.",
+    "sections": [
+      {
+        "heading": "Why countries trade: comparative advantage",
+        "text": "Kazakhstan exports oil, metals and grain, and imports machinery, cars and many consumer goods. But why not make everything at home? Because specialization pays off.\n\nAbsolute advantage belongs to whoever makes a good at lower cost. But trade pays even when a country has a comparative advantage: its opportunity cost of producing the good is lower. Example: a good lawyer types faster than her assistant, but it is better for her to work on clients' cases and leave the typing to the assistant. Her time is worth more.\n\nCountries are the same: each produces what it can make at a lower opportunity cost, and then they trade. As a result everyone has more goods, and at lower prices, than if each country made do with only its own efforts."
+      },
+      {
+        "heading": "Exchange rate: the price of one currency in another",
+        "text": "The exchange rate is the price of one currency expressed in another. For example, if the rate is 480 tenge per 1 dollar, an item costing 10 dollars in an online store will cost you 4,800 tenge (hypothetical example).\n\nThe rate depends on the supply of and demand for the currency. If a country exports a lot, foreigners buy its currency, and it becomes more expensive (appreciates). If imports grow or investors pull their money out, the currency becomes cheaper (depreciates). The rate is also influenced by central bank rates, inflation and people's expectations.\n\nKazakhstan has a floating exchange rate: it is formed by the market, and the National Bank intervenes only in special cases. A weaker tenge makes imports more expensive, so your purchases abroad cost more, but it helps exporters, since their goods become cheaper for foreigners."
+      },
+      {
+        "heading": "Protectionism, tariffs and trade blocs",
+        "text": "To protect their own producers, governments sometimes introduce tariffs (taxes on imports) and quotas (limits on volume). This is called protectionism. The upside: local firms get time to develop. The downside: goods become more expensive for buyers, choice shrinks, and other countries may respond with tariffs of their own.\n\nFree trade, by contrast, removes barriers. Countries join trade blocs: for example, Kazakhstan is a member of the Eurasian Economic Union, where goods move freely between member countries. The country is also a member of the World Trade Organization, which sets common rules.\n\nThe trade balance is the difference between exports and imports. If exports are larger, it is a surplus; if smaller, a deficit. A deficit is not always bad in itself; what matters is what the imported goods are used for: consumption or developing production."
+      },
+      {
+        "heading": "SharkLab breakdown",
+        "text": "Hypothetical example: the tenge weakened from 470 to 520 per dollar. The shark does not panic but looks at the company's report: in what currency is its revenue and in what currency are its costs? If it sells for rubles or tenge but buys goods in dollars, the margin melts away day by day. Find the share of imports in cost of goods and any foreign currency debt. Question for the founder: how many percentage points of margin will you lose at a rate of 560, and is there a hedge? The answer \"we haven't thought about it\" counts as a red flag."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Export",
+        "def": "Goods and services sold abroad."
+      },
+      {
+        "term": "Import",
+        "def": "Goods and services bought from abroad."
+      },
+      {
+        "term": "Comparative advantage",
+        "def": "The ability to produce a good at a lower opportunity cost."
+      },
+      {
+        "term": "Exchange rate",
+        "def": "The price of one currency in units of another."
+      },
+      {
+        "term": "Devaluation and currency depreciation",
+        "def": "A decline in the value of the national currency against foreign currencies."
+      },
+      {
+        "term": "Tariff",
+        "def": "A tax on imported (sometimes exported) goods."
+      },
+      {
+        "term": "Protectionism",
+        "def": "A policy of protecting the domestic market from foreign competition."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Why does international trade benefit countries?",
+        "options": [
+          "Because it abolishes competition",
+          "Because specialization by comparative advantage yields more goods for everyone",
+          "Because exports are always higher than imports",
+          "Because it makes collecting taxes easier"
+        ],
+        "answer": 1,
+        "explain": "Each country produces what costs it less in forgone opportunities, and exchange increases total output."
+      },
+      {
+        "q": "Country A has a lower opportunity cost of grain than country B. What does this mean?",
+        "options": [
+          "A has a comparative advantage in grain",
+          "B should export grain",
+          "A should import grain",
+          "Trade is impossible"
+        ],
+        "answer": 0,
+        "explain": "Comparative advantage is determined by a lower opportunity cost of production."
+      },
+      {
+        "q": "The rate is 500 tenge per dollar. How many tenge does a 20-dollar item cost (example)?",
+        "options": [
+          "25",
+          "10,000",
+          "2,500",
+          "520"
+        ],
+        "answer": 1,
+        "explain": "20 · 500 = 10,000 tenge."
+      },
+      {
+        "q": "What will happen if the tenge weakens?",
+        "options": [
+          "Imports will become cheaper",
+          "Prices will never change",
+          "Imports will become more expensive for residents of Kazakhstan",
+          "Exports will become less profitable"
+        ],
+        "answer": 2,
+        "explain": "More tenge are needed to buy foreign goods, so imports become more expensive, while exporters, on the contrary, find it easier to sell abroad."
+      },
+      {
+        "q": "What is a tariff?",
+        "options": [
+          "A subsidy for exporters",
+          "A discount on imports",
+          "A tax on imported goods",
+          "A fee for exchanging currency at an exchange office"
+        ],
+        "answer": 2,
+        "explain": "A tariff is a tax on goods crossing the border, most often imports. It makes foreign goods more expensive."
+      }
+    ]
+  },
+  {
+    "topic": "personal",
+    "title": "Personal Finance: Budget, Taxes, Investing and Risk",
+    "summary": "Personal finance starts with a budget and a cushion of 3-6 months of expenses, not with picking stocks. Taxes take part of your income, and this must be accounted for in advance. Return and risk come as a pair, and a promise of high returns without risk means fraud. This is educational material, not advice.",
+    "sections": [
+      {
+        "heading": "Budget and the 50/30/20 rule",
+        "text": "A budget is a plan of income and expenses. Without one, money just \"goes somewhere.\" A simple start is the 50/30/20 rule: half of income goes to needs (food, transport, utilities, phone), thirty percent to wants (cafes, subscriptions, clothes), and twenty to savings and paying off debts.\n\nFor example, if you have 200,000 tenge a month (hypothetical example), then 100,000 goes to needs, 60,000 to wants and 40,000 to savings. This is a guideline, not a law: you can change the proportions to fit your life.\n\nThe first savings goal is an emergency fund, usually equal to three to six months of expenses. It protects against surprises: losing a job, illness, a breakdown. Record your spending in a bank app or a spreadsheet, and after a month you will see where your money really goes."
+      },
+      {
+        "heading": "Taxes in Kazakhstan",
+        "text": "Taxes are mandatory payments to the state, which pay for schools, roads and hospitals. From a salary, the employer withholds personal income tax (IPN), pension contributions and mandatory health insurance contributions, and pays a number of further contributions itself. The exact rates and deductions change, so check the current Tax Code and the tax service website.\n\nTaxes are direct (on income and property) and indirect (VAT, which is already included in the price of a product in the store). So you pay taxes not only as an employee but every time you buy something.\n\nThe point of taxes is that they fund public goods that the market will not provide on its own. If you earn on the side, for example by tutoring or freelancing, keep in mind that income must be declared according to the rules, and it is better to find out in advance which tax regime suits you."
+      },
+      {
+        "heading": "Investing, return and risk",
+        "text": "Investing means putting money to work in order to earn income in the future. The main law: the higher the possible return, the higher the risk. A bank deposit is usually safe, but the income is modest. Stocks, bonds and real estate can bring more, but can also lose value.\n\nRisk is the probability that the outcome will be worse than expected. It is reduced by diversification: do not put all your eggs in one basket, spread your investments across different instruments. The time horizon also matters: the longer it is, the easier it is to ride out fluctuations.\n\nBefore any investment, ask yourself: do I understand how it works, where the income comes from, what happens if I lose part of the money, and do I have a safety cushion? Be careful with promises of guaranteed high returns: this is a common sign of a financial pyramid. This lesson is educational and is not financial advice."
+      },
+      {
+        "heading": "SharkLab breakdown",
+        "text": "A friend in a chat brags: \"20 percent a month, guaranteed.\" The shark takes out a calculator. 20 percent a month is more than 790 percent a year, and no one guarantees that. First question: where does this return come from, who is paying? Second: what happens to my cushion if the money is frozen? Then recalculate the result after taxes and fees. Check any claim with this scheme: source of income, risk of losing the whole amount, term and exit. No clear answer on even one point means you walk away."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Budget",
+        "def": "A plan of income and expenses for a period."
+      },
+      {
+        "term": "50/30/20 rule",
+        "def": "A guideline: 50 percent for needs, 30 for wants, 20 for savings."
+      },
+      {
+        "term": "Emergency fund",
+        "def": "A reserve of money for unforeseen circumstances, usually 3-6 months of expenses."
+      },
+      {
+        "term": "IPN (personal income tax)",
+        "def": "The individual income tax withheld from a person's income."
+      },
+      {
+        "term": "Indirect tax",
+        "def": "A tax included in the price of a good, for example VAT."
+      },
+      {
+        "term": "Diversification",
+        "def": "Spreading investments across different assets to reduce risk."
+      },
+      {
+        "term": "Financial pyramid (Ponzi scheme)",
+        "def": "A scheme in which returns to earlier participants are paid from the contributions of new ones; sooner or later it collapses."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Income is 200,000 tenge a month. How much goes to savings under the 50/30/20 rule?",
+        "options": [
+          "40,000",
+          "100,000",
+          "20,000",
+          "60,000"
+        ],
+        "answer": 0,
+        "explain": "20 percent of 200,000 is 40,000 tenge."
+      },
+      {
+        "q": "What is an emergency fund?",
+        "options": [
+          "A credit card with a limit",
+          "Shares of a large company",
+          "A reserve of 3-6 months of expenses for unforeseen events",
+          "A high-interest deposit"
+        ],
+        "answer": 2,
+        "explain": "The fund is there to get through a loss of income or sudden expenses without going into debt."
+      },
+      {
+        "q": "Which tax is indirect?",
+        "options": [
+          "Property tax",
+          "VAT in the price of a product",
+          "Pension contributions",
+          "IPN on salary"
+        ],
+        "answer": 1,
+        "explain": "VAT is included in the price of the product and is paid by the buyer, so it is an indirect tax."
+      },
+      {
+        "q": "How are return and risk of investments related?",
+        "options": [
+          "The higher the possible return, the higher the risk",
+          "They are not related",
+          "The higher the return, the lower the risk",
+          "Only stocks carry risk"
+        ],
+        "answer": 0,
+        "explain": "For a higher potential income, the market demands that you accept a greater risk of loss."
+      },
+      {
+        "q": "Which of the following is a warning sign of a financial pyramid?",
+        "options": [
+          "Transparent reporting and a license",
+          "A modest return",
+          "Diversification of investments",
+          "A promise of guaranteed high income"
+        ],
+        "answer": 3,
+        "explain": "It is impossible to guarantee a high return without risk. Such promises are a typical sign of a pyramid."
+      }
+    ]
+  }
+]

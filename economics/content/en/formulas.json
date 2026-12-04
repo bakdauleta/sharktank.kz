@@ -1,0 +1,1429 @@
+[
+  {
+    "id": "opportunity-cost",
+    "topic": "basics",
+    "name": "Opportunity Cost",
+    "formula": "Full cost of a choice = explicit costs + OC",
+    "variables": [
+      {
+        "sym": "OC",
+        "meaning": "opportunity cost: the benefit of the best rejected alternative",
+        "unit": "₸"
+      },
+      {
+        "sym": "explicit costs",
+        "meaning": "money spent on the chosen option",
+        "unit": "₸"
+      }
+    ],
+    "explain": "Every choice means giving up other possibilities. Opportunity cost is what has to be sacrificed, that is, the benefit of the best rejected option.",
+    "example": {
+      "given": "Aidar chose college: tuition is 300,000 ₸ per year. The best rejected alternative is a job paying 240,000 ₸ per year.",
+      "solution": "Full cost = 300,000 + 240,000",
+      "answer": "540,000 ₸ per year"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "explicit",
+          "label": "Explicit costs, ₸"
+        },
+        {
+          "key": "alt",
+          "label": "Benefit of the best alternative, ₸"
+        }
+      ],
+      "expr": "explicit + alt",
+      "resultLabel": "Full cost",
+      "resultUnit": "₸"
+    }
+  },
+  {
+    "id": "ppf-slope",
+    "topic": "basics",
+    "name": "Opportunity Cost along the Production Possibilities Frontier (PPF)",
+    "formula": "MRT = |ΔY / ΔX|",
+    "variables": [
+      {
+        "sym": "ΔY",
+        "meaning": "loss of output of good Y",
+        "unit": "units of Y"
+      },
+      {
+        "sym": "ΔX",
+        "meaning": "gain in output of good X",
+        "unit": "units of X"
+      }
+    ],
+    "explain": "The slope of the PPF shows how many units of good Y must be given up to obtain one additional unit of good X. When opportunity costs rise, the PPF is concave to the origin (bowed outward).",
+    "example": {
+      "given": "Wheat output rose from 100 to 105 t, potato output fell from 400 to 380 t.",
+      "solution": "|ΔY| = 20 t of potatoes, ΔX = 5 t of wheat",
+      "answer": "4 t of potatoes per 1 t of wheat"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "dy",
+          "label": "Loss of output Y (absolute value), units"
+        },
+        {
+          "key": "dx",
+          "label": "Gain in output X, units"
+        }
+      ],
+      "expr": "dy / dx",
+      "resultLabel": "MRT",
+      "resultUnit": "units of Y per unit of X"
+    }
+  },
+  {
+    "id": "elasticity-price",
+    "topic": "supply-demand",
+    "name": "Price Elasticity of Demand",
+    "formula": "Ed = %ΔQ / %ΔP",
+    "variables": [
+      {
+        "sym": "Ed",
+        "meaning": "price elasticity of demand",
+        "unit": ""
+      },
+      {
+        "sym": "%ΔQ",
+        "meaning": "percentage change in quantity demanded",
+        "unit": "%"
+      },
+      {
+        "sym": "%ΔP",
+        "meaning": "percentage change in price",
+        "unit": "%"
+      }
+    ],
+    "explain": "If |Ed| > 1, demand is elastic (responds strongly); if |Ed| < 1, it is inelastic. Demand for necessities is usually inelastic.",
+    "example": {
+      "given": "A cinema ticket price rose from 2,000 to 2,400 ₸ (+20%), and tickets sold fell from 1,000 to 900 (−10%).",
+      "solution": "Ed = −10% / 20% = −0.5",
+      "answer": "|Ed| = 0.5 < 1: demand is inelastic"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "dq",
+          "label": "Change in quantity demanded, %"
+        },
+        {
+          "key": "dp",
+          "label": "Change in price, %"
+        }
+      ],
+      "expr": "dq / dp",
+      "resultLabel": "Ed",
+      "resultUnit": ""
+    }
+  },
+  {
+    "id": "elasticity-income",
+    "topic": "supply-demand",
+    "name": "Income Elasticity of Demand",
+    "formula": "Ei = %ΔQ / %ΔI",
+    "variables": [
+      {
+        "sym": "Ei",
+        "meaning": "income elasticity of demand",
+        "unit": ""
+      },
+      {
+        "sym": "%ΔI",
+        "meaning": "percentage change in income",
+        "unit": "%"
+      }
+    ],
+    "explain": "Ei > 0 — a normal good; Ei > 1 — a luxury good; 0 < Ei < 1 — a necessity. Ei < 0 — an inferior good.",
+    "example": {
+      "given": "A family's income rose from 200,000 to 250,000 ₸ per month (+25%), and demand for spa trips rose by 40%.",
+      "solution": "Ei = 40% / 25% = 1.6",
+      "answer": "Ei = 1.6 > 1: a luxury good"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "dq",
+          "label": "Change in quantity demanded, %"
+        },
+        {
+          "key": "di",
+          "label": "Change in income, %"
+        }
+      ],
+      "expr": "dq / di",
+      "resultLabel": "Ei",
+      "resultUnit": ""
+    }
+  },
+  {
+    "id": "elasticity-cross",
+    "topic": "supply-demand",
+    "name": "Cross-Price Elasticity of Demand",
+    "formula": "Exy = %ΔQx / %ΔPy",
+    "variables": [
+      {
+        "sym": "Exy",
+        "meaning": "cross-price elasticity of demand for good X with respect to the price of good Y",
+        "unit": ""
+      },
+      {
+        "sym": "%ΔPy",
+        "meaning": "percentage change in the price of good Y",
+        "unit": "%"
+      }
+    ],
+    "explain": "Exy > 0 — goods X and Y are substitutes; Exy < 0 — complements; Exy = 0 — unrelated goods.",
+    "example": {
+      "given": "The price of tea rose by 10%, and demand for coffee rose by 5%.",
+      "solution": "Exy = 5% / 10% = 0.5",
+      "answer": "Exy = 0.5 > 0: tea and coffee are substitutes"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "dqx",
+          "label": "Change in quantity demanded of good X, %"
+        },
+        {
+          "key": "dpy",
+          "label": "Change in price of good Y, %"
+        }
+      ],
+      "expr": "dqx / dpy",
+      "resultLabel": "Exy",
+      "resultUnit": ""
+    }
+  },
+  {
+    "id": "market-equilibrium",
+    "topic": "supply-demand",
+    "name": "Equilibrium Price",
+    "formula": "Qd = a − bP, Qs = c + dP; at equilibrium Qd = Qs → P* = (a − c) / (b + d)",
+    "variables": [
+      {
+        "sym": "Qd",
+        "meaning": "quantity demanded",
+        "unit": "units"
+      },
+      {
+        "sym": "Qs",
+        "meaning": "quantity supplied",
+        "unit": "units"
+      },
+      {
+        "sym": "P*",
+        "meaning": "equilibrium price",
+        "unit": "₸"
+      }
+    ],
+    "explain": "Equilibrium is reached where quantity demanded equals quantity supplied. At a price above equilibrium there is a surplus; below it, a shortage.",
+    "example": {
+      "given": "Qd = 100 − 2P, Qs = 20 + 3P (P is in thousands of ₸ per unit of the good).",
+      "solution": "100 − 2P = 20 + 3P → 80 = 5P → P* = 16",
+      "answer": "P* = 16 thousand ₸, Q* = 100 − 2·16 = 68 units"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "a",
+          "label": "a (maximum demand at P = 0)"
+        },
+        {
+          "key": "b",
+          "label": "b (sensitivity of demand to price)"
+        },
+        {
+          "key": "c",
+          "label": "c (supply at P = 0)"
+        },
+        {
+          "key": "d",
+          "label": "d (sensitivity of supply to price)"
+        }
+      ],
+      "expr": "(a - c) / (b + d)",
+      "resultLabel": "Equilibrium price P*",
+      "resultUnit": "thousand ₸"
+    }
+  },
+  {
+    "id": "revenue",
+    "topic": "firm",
+    "name": "Total Revenue",
+    "formula": "TR = P × Q",
+    "variables": [
+      {
+        "sym": "TR",
+        "meaning": "total revenue",
+        "unit": "₸"
+      },
+      {
+        "sym": "P",
+        "meaning": "price per unit of output",
+        "unit": "₸"
+      },
+      {
+        "sym": "Q",
+        "meaning": "quantity of output sold",
+        "unit": "units"
+      }
+    ],
+    "explain": "Revenue is all the money a firm receives from selling its output, before costs are deducted.",
+    "example": {
+      "given": "A bakery sells a cake for 500 ₸; 1,200 were sold in a month.",
+      "solution": "TR = 500 × 1,200",
+      "answer": "600,000 ₸"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "p",
+          "label": "Price, ₸"
+        },
+        {
+          "key": "q",
+          "label": "Quantity, units"
+        }
+      ],
+      "expr": "p * q",
+      "resultLabel": "TR",
+      "resultUnit": "₸"
+    }
+  },
+  {
+    "id": "total-cost",
+    "topic": "firm",
+    "name": "Total Cost",
+    "formula": "TC = FC + VC",
+    "variables": [
+      {
+        "sym": "TC",
+        "meaning": "total cost",
+        "unit": "₸"
+      },
+      {
+        "sym": "FC",
+        "meaning": "fixed costs (rent, managers' salaries)",
+        "unit": "₸"
+      },
+      {
+        "sym": "VC",
+        "meaning": "variable costs (raw materials, piece-rate wages)",
+        "unit": "₸"
+      }
+    ],
+    "explain": "Fixed costs do not depend on the level of output; variable costs rise with it.",
+    "example": {
+      "given": "The bakery's rent is 150,000 ₸ per month, and raw material costs for the month are 200,000 ₸.",
+      "solution": "TC = 150,000 + 200,000",
+      "answer": "350,000 ₸"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "fc",
+          "label": "Fixed costs FC, ₸"
+        },
+        {
+          "key": "vc",
+          "label": "Variable costs VC, ₸"
+        }
+      ],
+      "expr": "fc + vc",
+      "resultLabel": "TC",
+      "resultUnit": "₸"
+    }
+  },
+  {
+    "id": "average-variable-cost",
+    "topic": "firm",
+    "name": "Average Variable Cost",
+    "formula": "AVC = VC / Q",
+    "variables": [
+      {
+        "sym": "AVC",
+        "meaning": "average variable cost",
+        "unit": "₸ per unit"
+      },
+      {
+        "sym": "VC",
+        "meaning": "variable costs",
+        "unit": "₸"
+      },
+      {
+        "sym": "Q",
+        "meaning": "output",
+        "unit": "units"
+      }
+    ],
+    "explain": "AVC shows how much variable cost falls on each unit of output.",
+    "example": {
+      "given": "Variable costs for the month are 200,000 ₸, output is 1,000 cakes.",
+      "solution": "AVC = 200,000 / 1,000",
+      "answer": "200 ₸ per cake"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "vc",
+          "label": "Variable costs VC, ₸"
+        },
+        {
+          "key": "q",
+          "label": "Quantity, units"
+        }
+      ],
+      "expr": "vc / q",
+      "resultLabel": "AVC",
+      "resultUnit": "₸ per unit"
+    }
+  },
+  {
+    "id": "average-total-cost",
+    "topic": "firm",
+    "name": "Average Total Cost",
+    "formula": "ATC = TC / Q",
+    "variables": [
+      {
+        "sym": "ATC",
+        "meaning": "average total cost (AC)",
+        "unit": "₸ per unit"
+      },
+      {
+        "sym": "TC",
+        "meaning": "total cost",
+        "unit": "₸"
+      },
+      {
+        "sym": "Q",
+        "meaning": "output",
+        "unit": "units"
+      }
+    ],
+    "explain": "ATC shows the full cost of one unit of output, including fixed costs.",
+    "example": {
+      "given": "Total cost is 350,000 ₸, output is 1,000 cakes.",
+      "solution": "ATC = 350,000 / 1,000",
+      "answer": "350 ₸ per cake"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "tc",
+          "label": "Total cost TC, ₸"
+        },
+        {
+          "key": "q",
+          "label": "Quantity, units"
+        }
+      ],
+      "expr": "tc / q",
+      "resultLabel": "ATC",
+      "resultUnit": "₸ per unit"
+    }
+  },
+  {
+    "id": "marginal-cost",
+    "topic": "firm",
+    "name": "Marginal Cost",
+    "formula": "MC = ΔTC / ΔQ",
+    "variables": [
+      {
+        "sym": "MC",
+        "meaning": "marginal cost: the increase in TC from producing one additional unit",
+        "unit": "₸ per unit"
+      },
+      {
+        "sym": "ΔTC",
+        "meaning": "change in total cost",
+        "unit": "₸"
+      },
+      {
+        "sym": "ΔQ",
+        "meaning": "change in output",
+        "unit": "units"
+      }
+    ],
+    "explain": "A firm profits from expanding output as long as marginal revenue is not below marginal cost (MR ≥ MC).",
+    "example": {
+      "given": "Output rose from 1,000 to 1,100 cakes, and total cost rose from 350,000 to 377,000 ₸.",
+      "solution": "MC = (377,000 − 350,000) / (1,100 − 1,000) = 27,000 / 100",
+      "answer": "270 ₸ per additional cake"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "dtc",
+          "label": "Change in TC, ₸"
+        },
+        {
+          "key": "dq",
+          "label": "Change in output, units"
+        }
+      ],
+      "expr": "dtc / dq",
+      "resultLabel": "MC",
+      "resultUnit": "₸ per unit"
+    }
+  },
+  {
+    "id": "profit",
+    "topic": "firm",
+    "name": "Firm's Economic Profit",
+    "formula": "π = TR − TC",
+    "variables": [
+      {
+        "sym": "π",
+        "meaning": "profit",
+        "unit": "₸"
+      },
+      {
+        "sym": "TR",
+        "meaning": "total revenue",
+        "unit": "₸"
+      },
+      {
+        "sym": "TC",
+        "meaning": "total cost",
+        "unit": "₸"
+      }
+    ],
+    "explain": "Profit is positive if revenue exceeds costs. If π < 0, the firm makes a loss.",
+    "example": {
+      "given": "Revenue for the month is 600,000 ₸, total cost is 350,000 ₸.",
+      "solution": "π = 600,000 − 350,000",
+      "answer": "250,000 ₸ profit"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "tr",
+          "label": "Revenue TR, ₸"
+        },
+        {
+          "key": "tc",
+          "label": "Cost TC, ₸"
+        }
+      ],
+      "expr": "tr - tc",
+      "resultLabel": "Profit π",
+      "resultUnit": "₸"
+    }
+  },
+  {
+    "id": "breakeven-point",
+    "topic": "firm",
+    "name": "Break-Even Point",
+    "formula": "Q* = FC / (P − AVC)",
+    "variables": [
+      {
+        "sym": "Q*",
+        "meaning": "output at which profit is zero",
+        "unit": "units"
+      },
+      {
+        "sym": "FC",
+        "meaning": "fixed costs",
+        "unit": "₸"
+      },
+      {
+        "sym": "P",
+        "meaning": "price per unit",
+        "unit": "₸"
+      },
+      {
+        "sym": "AVC",
+        "meaning": "average variable cost",
+        "unit": "₸ per unit"
+      }
+    ],
+    "explain": "P − AVC is the contribution of one unit towards covering fixed costs. Output above Q* yields a profit; below it, a loss.",
+    "example": {
+      "given": "FC = 150,000 ₸ per month, cake price is 500 ₸, AVC = 200 ₸.",
+      "solution": "Q* = 150,000 / (500 − 200) = 150,000 / 300",
+      "answer": "500 cakes per month"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "fc",
+          "label": "Fixed costs FC, ₸"
+        },
+        {
+          "key": "p",
+          "label": "Price P, ₸"
+        },
+        {
+          "key": "avc",
+          "label": "AVC, ₸ per unit"
+        }
+      ],
+      "expr": "fc / (p - avc)",
+      "resultLabel": "Q*",
+      "resultUnit": "units"
+    }
+  },
+  {
+    "id": "lerner-index",
+    "topic": "markets",
+    "name": "Lerner Index (Market Power)",
+    "formula": "L = (P − MC) / P",
+    "variables": [
+      {
+        "sym": "L",
+        "meaning": "Lerner index: 0 — perfect competition, closer to 1 — strong monopoly power",
+        "unit": ""
+      },
+      {
+        "sym": "P",
+        "meaning": "price",
+        "unit": "₸"
+      },
+      {
+        "sym": "MC",
+        "meaning": "marginal cost",
+        "unit": "₸"
+      }
+    ],
+    "explain": "The larger the gap between price and marginal cost, the greater the firm's market power.",
+    "example": {
+      "given": "A monopolist sells a good for 1,200 ₸ at a marginal cost of 800 ₸.",
+      "solution": "L = (1,200 − 800) / 1,200 = 400 / 1,200",
+      "answer": "L ≈ 0.33"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "p",
+          "label": "Price P, ₸"
+        },
+        {
+          "key": "mc",
+          "label": "Marginal cost MC, ₸"
+        }
+      ],
+      "expr": "(p - mc) / p",
+      "resultLabel": "L",
+      "resultUnit": ""
+    }
+  },
+  {
+    "id": "hhi-concentration",
+    "topic": "markets",
+    "name": "HHI Concentration Index (Two Firms)",
+    "formula": "HHI = s₁² + s₂² (shares in %); in general HHI = Σ sᵢ²",
+    "variables": [
+      {
+        "sym": "HHI",
+        "meaning": "Herfindahl–Hirschman Index",
+        "unit": ""
+      },
+      {
+        "sym": "s₁, s₂",
+        "meaning": "market shares of the firms, in percent",
+        "unit": "%"
+      }
+    ],
+    "explain": "HHI below 1,500 — low concentration; 1,500–2,500 — moderate; above 2,500 — high. The example is for a market with two firms.",
+    "example": {
+      "given": "There are two firms in the market with shares of 60% and 40%.",
+      "solution": "HHI = 60² + 40² = 3,600 + 1,600",
+      "answer": "HHI = 5,200 — high concentration"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "s1",
+          "label": "Share of firm 1, %"
+        },
+        {
+          "key": "s2",
+          "label": "Share of firm 2, %"
+        }
+      ],
+      "expr": "s1 ** 2 + s2 ** 2",
+      "resultLabel": "HHI",
+      "resultUnit": ""
+    }
+  },
+  {
+    "id": "cpi-inflation",
+    "topic": "money-banks",
+    "name": "Inflation Based on the Consumer Price Index (CPI)",
+    "formula": "π = (CPI_t − CPI_(t−1)) / CPI_(t−1) × 100%",
+    "variables": [
+      {
+        "sym": "π",
+        "meaning": "annual inflation rate",
+        "unit": "%"
+      },
+      {
+        "sym": "CPI",
+        "meaning": "consumer price index (base period = 100)",
+        "unit": ""
+      }
+    ],
+    "explain": "The CPI reflects the cost of a typical consumer basket. A rising CPI means the same money buys fewer goods.",
+    "example": {
+      "given": "The CPI was 120 last year and 126 this year.",
+      "solution": "π = (126 − 120) / 120 × 100%",
+      "answer": "π = 5%"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "cpiNew",
+          "label": "CPI, current year"
+        },
+        {
+          "key": "cpiOld",
+          "label": "CPI, previous year"
+        }
+      ],
+      "expr": "(cpiNew - cpiOld) / cpiOld * 100",
+      "resultLabel": "Inflation π",
+      "resultUnit": "%"
+    }
+  },
+  {
+    "id": "simple-interest",
+    "topic": "money-banks",
+    "name": "Simple Interest",
+    "formula": "I = P × r × t",
+    "variables": [
+      {
+        "sym": "I",
+        "meaning": "interest earned",
+        "unit": "₸"
+      },
+      {
+        "sym": "P",
+        "meaning": "principal (deposit or loan)",
+        "unit": "₸"
+      },
+      {
+        "sym": "r",
+        "meaning": "annual interest rate",
+        "unit": "%"
+      },
+      {
+        "sym": "t",
+        "meaning": "time",
+        "unit": "years"
+      }
+    ],
+    "explain": "Interest accrues only on the original principal and is not capitalized.",
+    "example": {
+      "given": "A deposit of 1,000,000 ₸ at 10% per year for 3 years without capitalization.",
+      "solution": "I = 1,000,000 × 0.10 × 3",
+      "answer": "300,000 ₸ in interest"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "p",
+          "label": "Principal P, ₸"
+        },
+        {
+          "key": "r",
+          "label": "Rate r, % per year"
+        },
+        {
+          "key": "t",
+          "label": "Term t, years"
+        }
+      ],
+      "expr": "p * r / 100 * t",
+      "resultLabel": "Interest I",
+      "resultUnit": "₸"
+    }
+  },
+  {
+    "id": "compound-interest",
+    "topic": "money-banks",
+    "name": "Compound Interest",
+    "formula": "FV = P × (1 + r/100)^t",
+    "variables": [
+      {
+        "sym": "FV",
+        "meaning": "amount after t years with capitalization",
+        "unit": "₸"
+      },
+      {
+        "sym": "P",
+        "meaning": "principal",
+        "unit": "₸"
+      },
+      {
+        "sym": "r",
+        "meaning": "annual interest rate",
+        "unit": "%"
+      },
+      {
+        "sym": "t",
+        "meaning": "time",
+        "unit": "years"
+      }
+    ],
+    "explain": "Interest is added to the principal and itself starts earning interest. Over a long period, compound interest therefore yields noticeably more than simple interest.",
+    "example": {
+      "given": "A deposit of 1,000,000 ₸ at 10% per year with annual compounding for 3 years.",
+      "solution": "FV = 1,000,000 × 1.1³ = 1,000,000 × 1.331",
+      "answer": "1,331,000 ₸ (earnings of 331,000 ₸)"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "p",
+          "label": "Principal P, ₸"
+        },
+        {
+          "key": "r",
+          "label": "Rate r, % per year"
+        },
+        {
+          "key": "t",
+          "label": "Term t, years"
+        }
+      ],
+      "expr": "p * (1 + r / 100) ** t",
+      "resultLabel": "FV",
+      "resultUnit": "₸"
+    }
+  },
+  {
+    "id": "fisher-real-rate",
+    "topic": "money-banks",
+    "name": "Real Interest Rate (Fisher Equation)",
+    "formula": "r_real = (1 + i) / (1 + π) − 1 ≈ i − π",
+    "variables": [
+      {
+        "sym": "i",
+        "meaning": "nominal interest rate on a deposit or loan",
+        "unit": "%"
+      },
+      {
+        "sym": "π",
+        "meaning": "inflation",
+        "unit": "%"
+      },
+      {
+        "sym": "r",
+        "meaning": "real interest rate: growth in purchasing power",
+        "unit": "%"
+      }
+    ],
+    "explain": "The real rate shows by how much the purchasing power of a deposit has grown. If it is negative, inflation eats away the deposit.",
+    "example": {
+      "given": "A deposit earns 12% per year, inflation is 8%.",
+      "solution": "(1.12 / 1.08) − 1 ≈ 0.037",
+      "answer": "Real rate ≈ 3.7% (approximately 12 − 8 = 4%)"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "nom",
+          "label": "Nominal rate i, %"
+        },
+        {
+          "key": "infl",
+          "label": "Inflation π, %"
+        }
+      ],
+      "expr": "((1 + nom / 100) / (1 + infl / 100) - 1) * 100",
+      "resultLabel": "Real interest rate",
+      "resultUnit": "%"
+    }
+  },
+  {
+    "id": "rule-of-72",
+    "topic": "money-banks",
+    "name": "Rule of 72",
+    "formula": "Years to double ≈ 72 / r",
+    "variables": [
+      {
+        "sym": "r",
+        "meaning": "annual interest rate (return) in percent",
+        "unit": "%"
+      }
+    ],
+    "explain": "An approximate estimate of how many years it takes for capital to double under compound interest. The exact formula would give about 69.3 / r.",
+    "example": {
+      "given": "A deposit at 6% per year.",
+      "solution": "72 / 6",
+      "answer": "Doubling in about 12 years"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "r",
+          "label": "Annual rate r, %"
+        }
+      ],
+      "expr": "72 / r",
+      "resultLabel": "Years to double",
+      "resultUnit": "years"
+    }
+  },
+  {
+    "id": "money-multiplier",
+    "topic": "money-banks",
+    "name": "Money Multiplier",
+    "formula": "m = 1 / rr",
+    "variables": [
+      {
+        "sym": "m",
+        "meaning": "money multiplier (simplified, no cash holdings)",
+        "unit": ""
+      },
+      {
+        "sym": "rr",
+        "meaning": "required reserve ratio",
+        "unit": "%"
+      }
+    ],
+    "explain": "Banks lend out part of deposits, and the money returns to the banking system again and again. The lower the reserve ratio, the larger the multiplier.",
+    "example": {
+      "given": "The required reserve ratio is 10%, a new deposit is 100,000 ₸.",
+      "solution": "m = 100 / 10 = 10",
+      "answer": "Banks can create up to 1,000,000 ₸ of money (100,000 × 10)"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "rr",
+          "label": "Reserve ratio rr, %"
+        }
+      ],
+      "expr": "100 / rr",
+      "resultLabel": "Multiplier m",
+      "resultUnit": ""
+    }
+  },
+  {
+    "id": "gdp-expenditure",
+    "topic": "macro",
+    "name": "GDP by the Expenditure Approach",
+    "formula": "Y = C + I + G + NX, where NX = X − M",
+    "variables": [
+      {
+        "sym": "Y",
+        "meaning": "GDP by expenditure",
+        "unit": "billion ₸"
+      },
+      {
+        "sym": "C",
+        "meaning": "household consumption expenditure",
+        "unit": "billion ₸"
+      },
+      {
+        "sym": "I",
+        "meaning": "business investment",
+        "unit": "billion ₸"
+      },
+      {
+        "sym": "G",
+        "meaning": "government expenditure",
+        "unit": "billion ₸"
+      },
+      {
+        "sym": "NX",
+        "meaning": "net exports (exports − imports)",
+        "unit": "billion ₸"
+      }
+    ],
+    "explain": "GDP equals the sum of all final expenditure on goods and services produced in the country in a year.",
+    "example": {
+      "given": "C = 12,000, I = 3,000, G = 4,000, exports 4,500, imports 3,700 (billion ₸).",
+      "solution": "NX = 4,500 − 3,700 = 800; Y = 12,000 + 3,000 + 4,000 + 800",
+      "answer": "Y = 19,800 billion ₸"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "c",
+          "label": "Consumption C, billion ₸"
+        },
+        {
+          "key": "i",
+          "label": "Investment I, billion ₸"
+        },
+        {
+          "key": "g",
+          "label": "Government spending G, billion ₸"
+        },
+        {
+          "key": "nx",
+          "label": "Net exports NX, billion ₸"
+        }
+      ],
+      "expr": "c + i + g + nx",
+      "resultLabel": "GDP Y",
+      "resultUnit": "billion ₸"
+    }
+  },
+  {
+    "id": "real-gdp",
+    "topic": "macro",
+    "name": "Real GDP",
+    "formula": "Real GDP = Nominal GDP / Deflator × 100",
+    "variables": [
+      {
+        "sym": "Nominal GDP",
+        "meaning": "GDP in current prices",
+        "unit": "billion ₸"
+      },
+      {
+        "sym": "Deflator",
+        "meaning": "GDP price index (base year = 100)",
+        "unit": ""
+      }
+    ],
+    "explain": "Real GDP is adjusted for price increases and shows whether the real volume of production has grown.",
+    "example": {
+      "given": "Nominal GDP is 19,800 billion ₸, the deflator is 110.",
+      "solution": "19,800 / 110 × 100",
+      "answer": "Real GDP = 18,000 billion ₸ (in base-year prices)"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "nominal",
+          "label": "Nominal GDP, billion ₸"
+        },
+        {
+          "key": "deflator",
+          "label": "Deflator, base year = 100"
+        }
+      ],
+      "expr": "nominal / deflator * 100",
+      "resultLabel": "Real GDP",
+      "resultUnit": "billion ₸"
+    }
+  },
+  {
+    "id": "gdp-deflator",
+    "topic": "macro",
+    "name": "GDP Deflator",
+    "formula": "Deflator = Nominal GDP / Real GDP × 100",
+    "variables": [
+      {
+        "sym": "Deflator",
+        "meaning": "price index of all goods and services produced",
+        "unit": ""
+      },
+      {
+        "sym": "Nominal GDP",
+        "meaning": "GDP in current prices",
+        "unit": "billion ₸"
+      },
+      {
+        "sym": "Real GDP",
+        "meaning": "GDP in base-year prices",
+        "unit": "billion ₸"
+      }
+    ],
+    "explain": "Unlike the CPI, the deflator covers all goods and services produced, including exports, and does not use a fixed basket.",
+    "example": {
+      "given": "Nominal GDP is 22,000 billion ₸, real GDP is 20,000 billion ₸.",
+      "solution": "22,000 / 20,000 × 100",
+      "answer": "Deflator = 110"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "nominal",
+          "label": "Nominal GDP, billion ₸"
+        },
+        {
+          "key": "real",
+          "label": "Real GDP, billion ₸"
+        }
+      ],
+      "expr": "nominal / real * 100",
+      "resultLabel": "Deflator",
+      "resultUnit": ""
+    }
+  },
+  {
+    "id": "unemployment-rate",
+    "topic": "macro",
+    "name": "Unemployment Rate",
+    "formula": "u = U / (U + E) × 100%",
+    "variables": [
+      {
+        "sym": "u",
+        "meaning": "unemployment rate",
+        "unit": "%"
+      },
+      {
+        "sym": "U",
+        "meaning": "number of unemployed",
+        "unit": "people"
+      },
+      {
+        "sym": "E",
+        "meaning": "number of employed",
+        "unit": "people"
+      }
+    ],
+    "explain": "The unemployed are members of the labor force who are without work and actively seeking it. The labor force equals the unemployed plus the employed.",
+    "example": {
+      "given": "There are 50,000 unemployed and 950,000 employed people.",
+      "solution": "u = 50,000 / (50,000 + 950,000) × 100%",
+      "answer": "u = 5%"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "unemployed",
+          "label": "Unemployed U, people"
+        },
+        {
+          "key": "employed",
+          "label": "Employed E, people"
+        }
+      ],
+      "expr": "unemployed / (unemployed + employed) * 100",
+      "resultLabel": "Unemployment rate",
+      "resultUnit": "%"
+    }
+  },
+  {
+    "id": "quantity-equation",
+    "topic": "macro",
+    "name": "Equation of Exchange (MV = PQ)",
+    "formula": "M × V = P × Q → P = M × V / Q",
+    "variables": [
+      {
+        "sym": "M",
+        "meaning": "money supply",
+        "unit": "₸"
+      },
+      {
+        "sym": "V",
+        "meaning": "velocity of money (how many times money changes hands in a period)",
+        "unit": "times"
+      },
+      {
+        "sym": "P",
+        "meaning": "average price level",
+        "unit": "₸ per unit"
+      },
+      {
+        "sym": "Q",
+        "meaning": "real volume of transactions or output",
+        "unit": "units"
+      }
+    ],
+    "explain": "With V and Q constant, growth in the money supply M leads to a proportional rise in the price level P. This is how money creation is linked to inflation.",
+    "example": {
+      "given": "M = 5,000,000,000 ₸, V = 4, Q = 2,000,000 units.",
+      "solution": "P = 5,000,000,000 × 4 / 2,000,000",
+      "answer": "P = 10,000 ₸ per unit"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "m",
+          "label": "Money supply M, ₸"
+        },
+        {
+          "key": "v",
+          "label": "Velocity V, times"
+        },
+        {
+          "key": "q",
+          "label": "Real output Q, units"
+        }
+      ],
+      "expr": "m * v / q",
+      "resultLabel": "Price level P",
+      "resultUnit": "₸ per unit"
+    }
+  },
+  {
+    "id": "cross-rate",
+    "topic": "trade",
+    "name": "Cross Exchange Rate (Calculated via the Dollar)",
+    "formula": "₸/EUR = (₸/USD) × (USD/EUR)",
+    "variables": [
+      {
+        "sym": "₸/USD",
+        "meaning": "tenge-dollar rate: how many ₸ per 1 USD",
+        "unit": "₸"
+      },
+      {
+        "sym": "USD/EUR",
+        "meaning": "dollar-euro rate: how many USD per 1 EUR",
+        "unit": "USD"
+      }
+    ],
+    "explain": "A cross rate is the exchange rate of two currencies calculated through a third, usually the dollar. This is how exchange offices and banks price currencies without a direct quote.",
+    "example": {
+      "given": "1 USD = 500 ₸, 1 EUR = 1.08 USD.",
+      "solution": "₸/EUR = 500 × 1.08",
+      "answer": "1 EUR = 540 ₸"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "kztUsd",
+          "label": "Rate: ₸ per 1 USD"
+        },
+        {
+          "key": "usdEur",
+          "label": "Rate: USD per 1 EUR"
+        }
+      ],
+      "expr": "kztUsd * usdEur",
+      "resultLabel": "Rate: ₸ per 1 EUR",
+      "resultUnit": "₸"
+    }
+  },
+  {
+    "id": "currency-change",
+    "topic": "trade",
+    "name": "Change in the Exchange Rate",
+    "formula": "%Δe = (e₁ − e₀) / e₀ × 100%",
+    "variables": [
+      {
+        "sym": "e₀",
+        "meaning": "rate at the start (₸ per 1 USD)",
+        "unit": "₸"
+      },
+      {
+        "sym": "e₁",
+        "meaning": "rate at the end (₸ per 1 USD)",
+        "unit": "₸"
+      }
+    ],
+    "explain": "A rise in the dollar rate in tenge means the tenge has depreciated: more tenge must be paid for the same foreign currency. For the tenge, its percentage change is calculated as 1 − e₀/e₁.",
+    "example": {
+      "given": "The rate rose from 500 to 520 ₸ per 1 USD.",
+      "solution": "%Δe = (520 − 500) / 500 × 100%",
+      "answer": "The dollar appreciated by 4%; the tenge depreciated by about 3.8%"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "e0",
+          "label": "Old rate e₀, ₸ per 1 USD"
+        },
+        {
+          "key": "e1",
+          "label": "New rate e₁, ₸ per 1 USD"
+        }
+      ],
+      "expr": "(e1 - e0) / e0 * 100",
+      "resultLabel": "Change in exchange rate",
+      "resultUnit": "%"
+    }
+  },
+  {
+    "id": "trade-balance",
+    "topic": "trade",
+    "name": "Net Exports (Trade Balance)",
+    "formula": "NX = X − M",
+    "variables": [
+      {
+        "sym": "NX",
+        "meaning": "net exports (trade balance)",
+        "unit": "billion ₸"
+      },
+      {
+        "sym": "X",
+        "meaning": "exports of goods and services",
+        "unit": "billion ₸"
+      },
+      {
+        "sym": "M",
+        "meaning": "imports of goods and services",
+        "unit": "billion ₸"
+      }
+    ],
+    "explain": "Positive NX is a trade surplus, negative is a trade deficit. Net exports are a component of GDP by expenditure.",
+    "example": {
+      "given": "Exports are 4,500 billion ₸, imports are 3,800 billion ₸.",
+      "solution": "NX = 4,500 − 3,800",
+      "answer": "NX = 700 billion ₸ (surplus)"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "x",
+          "label": "Exports X, billion ₸"
+        },
+        {
+          "key": "m",
+          "label": "Imports M, billion ₸"
+        }
+      ],
+      "expr": "x - m",
+      "resultLabel": "Net exports NX",
+      "resultUnit": "billion ₸"
+    }
+  },
+  {
+    "id": "ipn-kz",
+    "topic": "personal",
+    "name": "Personal Income Tax (IPN) in Kazakhstan",
+    "formula": "IPN = 10% × Income",
+    "variables": [
+      {
+        "sym": "IPN",
+        "meaning": "personal income tax (simplified)",
+        "unit": "₸"
+      },
+      {
+        "sym": "Income",
+        "meaning": "taxable income for the period",
+        "unit": "₸"
+      }
+    ],
+    "explain": "Simplified model: a 10% rate on income. In practice, mandatory pension contributions and health insurance contributions are also withheld from income, and social and tax deductions are taken into account. Check the current Tax Code of the Republic of Kazakhstan.",
+    "example": {
+      "given": "A salary of 300,000 ₸ per month.",
+      "solution": "IPN = 0.10 × 300,000",
+      "answer": "30,000 ₸ per month (simplified)"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "income",
+          "label": "Income, ₸"
+        }
+      ],
+      "expr": "income * 0.10",
+      "resultLabel": "IPN",
+      "resultUnit": "₸"
+    }
+  },
+  {
+    "id": "roi",
+    "topic": "personal",
+    "name": "Return on Investment (ROI)",
+    "formula": "ROI = (Return − Investment) / Investment × 100%",
+    "variables": [
+      {
+        "sym": "ROI",
+        "meaning": "return on investment",
+        "unit": "%"
+      },
+      {
+        "sym": "Return",
+        "meaning": "final value or income received from the investment",
+        "unit": "₸"
+      },
+      {
+        "sym": "Investment",
+        "meaning": "amount initially invested",
+        "unit": "₸"
+      }
+    ],
+    "explain": "ROI shows how much profit each tenge invested has earned. To compare investments over different periods, the annual return is more convenient.",
+    "example": {
+      "given": "200,000 ₸ was invested, and a year later the final amount is 260,000 ₸.",
+      "solution": "ROI = (260,000 − 200,000) / 200,000 × 100%",
+      "answer": "ROI = 30% per year"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "income",
+          "label": "Final amount, ₸"
+        },
+        {
+          "key": "invest",
+          "label": "Investment, ₸"
+        }
+      ],
+      "expr": "(income - invest) / invest * 100",
+      "resultLabel": "ROI",
+      "resultUnit": "%"
+    }
+  },
+  {
+    "id": "budget-50-30-20",
+    "topic": "personal",
+    "name": "50/30/20 Budget",
+    "formula": "Needs = 50% × Income; Wants = 30% × Income; Savings = 20% × Income",
+    "variables": [
+      {
+        "sym": "Income",
+        "meaning": "net monthly income",
+        "unit": "₸"
+      }
+    ],
+    "explain": "A simple rule for allocating income: half for essential expenses, three-tenths for wants, and one-fifth for savings and investment.",
+    "example": {
+      "given": "Net income is 400,000 ₸ per month.",
+      "solution": "Needs 50% = 200,000; wants 30% = 120,000; savings 20% = 80,000",
+      "answer": "Savings: 80,000 ₸ per month"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "income",
+          "label": "Net income, ₸"
+        }
+      ],
+      "expr": "income * 0.2",
+      "resultLabel": "Savings (20%)",
+      "resultUnit": "₸"
+    }
+  },
+  {
+    "id": "purchasing-power",
+    "topic": "personal",
+    "name": "Purchasing Power after N Years",
+    "formula": "P_future = P_now / (1 + π)^N",
+    "variables": [
+      {
+        "sym": "P_now",
+        "meaning": "amount, or the value of a basket of goods, today",
+        "unit": "₸"
+      },
+      {
+        "sym": "π",
+        "meaning": "average annual inflation",
+        "unit": "%"
+      },
+      {
+        "sym": "N",
+        "meaning": "number of years",
+        "unit": "years"
+      }
+    ],
+    "explain": "Shows how much of today's amount will be worth in goods after N years at a given inflation rate. Money kept without interest loses purchasing power.",
+    "example": {
+      "given": "1,000,000 ₸ is kept at home for 5 years, inflation is 8% per year.",
+      "solution": "1,000,000 / 1.08⁵ ≈ 1,000,000 / 1.4693",
+      "answer": "≈ 680,600 ₸ in today's prices"
+    },
+    "calc": {
+      "inputs": [
+        {
+          "key": "price",
+          "label": "Amount now, ₸"
+        },
+        {
+          "key": "infl",
+          "label": "Inflation, % per year"
+        },
+        {
+          "key": "years",
+          "label": "Years"
+        }
+      ],
+      "expr": "price / (1 + infl / 100) ** years",
+      "resultLabel": "Purchasing power",
+      "resultUnit": "₸"
+    }
+  }
+]

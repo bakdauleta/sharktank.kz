@@ -1,6 +1,7 @@
 /*
  * js/tools.js — интерактивные инструменты приложения «Экономика 11–12».
- * Задаёт window.FinTools = { renderCalculator, renderQuiz, renderPersonalTools }.
+ * Задаёт window.FinTools = { renderCalculator, renderQuiz, renderPersonalTools,
+ *   setLang('ru'|'en'), getLang(), lang }. Тексты — в словаре I18N, функция tr(key).
  * Чистый JS без библиотек. Формулы разбираются собственным парсером
  * (токенайзер + рекурсивный спуск), без eval и new Function.
  */
@@ -8,6 +9,283 @@
   'use strict';
 
   var root = (typeof window !== 'undefined') ? window : globalThis;
+
+  /* ======================================================================
+   * 0. Язык интерфейса (RU / EN)
+   * ==================================================================== */
+
+  var lang = 'ru';
+  var I18N = {
+    ru: {
+      'e.noFormula': 'Формула не задана',
+      'e.badNumber': 'Неверная запись числа в позиции {pos}',
+      'e.badChar': 'Недопустимый символ «{c}» в позиции {pos}',
+      'e.end': 'конец формулы',
+      'e.tok': '«{v}» (позиция {pos})',
+      'e.expected': 'Ожидалось «{t}», а встретилось {d}',
+      'e.unclosed': 'Не закрыта скобка, открытая в позиции {pos}',
+      'e.unknownFn': 'Неизвестная функция «{f}». Разрешены: {list}',
+      'e.arity': 'Функция {f} принимает аргументов: {a}, передано: {n}',
+      'e.unknownName': 'Неизвестное имя «{v}»',
+      'e.unknownVar': 'Неизвестная переменная «{v}»',
+      'e.unexpected': 'Неожиданно встретилось {d}',
+      'e.extra': 'Лишний фрагмент: {d}',
+      'e.notNumber': 'Значение «{v}» не является числом',
+      'e.div0': 'Деление на ноль: знаменатель равен 0',
+      'e.pow': 'Степень не определена для этих значений',
+      'e.sqrt': 'Корень из отрицательного числа не определён',
+      'e.log': 'Логарифм определён только для положительных чисел',
+      'e.fnNaN': 'Функция {f} не определена для этих значений',
+      'e.internal': 'Внутренняя ошибка разбора',
+      'e.inf': 'Результат слишком велик или не определён',
+      'e.fill': 'Заполните поле «{l}»',
+      'e.nan': 'В поле «{l}» должно быть число',
+
+      'calc.none': 'Для этой формулы калькулятор не предусмотрен.',
+      'calc.badExpr': 'Формула калькулятора записана с ошибкой: ',
+      'calc.result': 'Результат',
+      'calc.fail': 'Не удалось посчитать: ',
+
+      'quiz.soon': 'Вопросы к этой теме готовятся.',
+      'quiz.progress': 'Вопрос {i} из {n}',
+      'quiz.right': 'Правильно!',
+      'quiz.wrong': 'Неправильно.',
+      'quiz.correctAnswer': 'Верный ответ: ',
+      'quiz.show': 'Показать результат',
+      'quiz.next': 'Следующий вопрос',
+      'quiz.score': 'Результат: {c} из {n}',
+      'quiz.msg.all': 'Отлично, все ответы верные!',
+      'quiz.msg.good': 'Хороший результат. Просмотрите вопросы с ошибками.',
+      'quiz.msg.low': 'Стоит перечитать урок и попробовать ещё раз.',
+      'quiz.shark.all': 'Настоящая акула 🦈',
+      'quiz.shark.good': 'Почти акула. Ещё круг!',
+      'quiz.shark.low': 'Ещё круг — и ты акула',
+      'quiz.again': 'Ещё раз',
+
+      'dep.title': 'Депозит: сложный процент с пополнением',
+      'dep.P': 'Начальная сумма, ₸',
+      'dep.R': 'Ставка, % годовых',
+      'dep.N': 'Срок, лет',
+      'dep.M': 'Капитализация',
+      'dep.m12': 'ежемесячно',
+      'dep.m4': 'ежеквартально',
+      'dep.m1': 'раз в год',
+      'dep.D': 'Пополнение в месяц, ₸',
+      'dep.n1': 'Без пополнений: ',
+      'dep.n2': ', где P — начальная сумма, r — годовая ставка (доля), m — число капитализаций в год, n — срок в годах. Проценты начисляются и на прошлые проценты, поэтому сумма растёт быстрее, чем при простом проценте. Пополнения вносятся в конце каждого месяца и тоже начинают приносить доход. Расчёт без учёта налогов.',
+      'dep.lP': 'Начальная сумма',
+      'dep.lR': 'Ставка',
+      'dep.lN': 'Срок',
+      'dep.lD': 'Пополнение в месяц',
+      'dep.eNeg': 'Суммы не могут быть отрицательными',
+      'dep.eRate': 'Ставка должна быть от 0 до 100%',
+      'dep.eYears': 'Срок — целое число лет от 1 до 50',
+      'dep.total': 'Итог через {n}',
+      'dep.own': 'Вложено своих денег',
+      'dep.income': 'Доход от процентов',
+      'dep.h.year': 'Год',
+      'dep.h.contrib': 'Вложено всего',
+      'dep.h.interest': 'Проценты за год',
+      'dep.h.balance': 'Сумма на конец года',
+
+      'loan.title': 'Кредит: аннуитетный платёж',
+      'loan.S': 'Сумма кредита, ₸',
+      'loan.R': 'Ставка, % годовых',
+      'loan.N': 'Срок, месяцев',
+      'loan.n1': 'Аннуитет — одинаковый платёж каждый месяц: ',
+      'loan.n2': ', где S — сумма кредита, i — ставка за месяц (годовая / 12 / 100), n — число месяцев. В начале большая часть платежа уходит на проценты, к концу — на погашение долга. Переплата = A · n − S. Реальный банк добавляет комиссии, смотрите ГЭСВ в договоре.',
+      'loan.lS': 'Сумма кредита',
+      'loan.lR': 'Ставка',
+      'loan.lN': 'Срок',
+      'loan.eS': 'Сумма кредита должна быть больше нуля',
+      'loan.eRate': 'Ставка должна быть от 0 до 100%',
+      'loan.eN': 'Срок — целое число месяцев от 1 до 360',
+      'loan.pay': 'Ежемесячный платёж',
+      'loan.total': 'Всего выплатите',
+      'loan.over': 'Переплата',
+      'loan.h.month': 'Месяц',
+      'loan.h.pay': 'Платёж',
+      'loan.h.interest': 'Проценты',
+      'loan.h.principal': 'Основной долг',
+      'loan.h.left': 'Остаток',
+
+      'bud.title': 'Бюджет 50/30/20',
+      'bud.I': 'Доход в месяц после налогов, ₸',
+      'bud.n1': 'Правило делит доход на три части: ',
+      'bud.f': '50% нужды · 30% желания · 20% сбережения',
+      'bud.n2': '. Нужды — жильё, еда, транспорт, коммунальные услуги, обязательные платежи по кредитам. Желания — кафе, развлечения, покупки сверх необходимого. Сбережения — подушка безопасности (3–6 месячных расходов) и инвестиции. Это ориентир: при небольшом доходе доля нужд обычно выше.',
+      'bud.lI': 'Доход',
+      'bud.eNeg': 'Доход не может быть отрицательным',
+      'bud.needs': 'Нужды (50%)',
+      'bud.wants': 'Желания (30%)',
+      'bud.save': 'Сбережения (20%)',
+      'bud.year': 'Сбережения за год',
+
+      'inf.title': 'Инфляция: сколько будут стоить деньги',
+      'inf.A': 'Сумма сегодня, ₸',
+      'inf.Pi': 'Инфляция, % в год',
+      'inf.N': 'Через сколько лет',
+      'inf.n1': 'Покупательная способность суммы через n лет: ',
+      'inf.n2': ', а цена той же корзины товаров вырастет до ',
+      'inf.n3': ', где π — годовая инфляция (доля). Чтобы сбережения не «таяли», их доходность должна быть выше инфляции.',
+      'inf.lA': 'Сумма',
+      'inf.lPi': 'Инфляция',
+      'inf.lN': 'Срок',
+      'inf.eNeg': 'Сумма не может быть отрицательной',
+      'inf.ePi': 'Инфляция должна быть больше −100% и не больше 1000%',
+      'inf.eN': 'Срок — целое число лет от 1 до 50',
+      'inf.buys': 'Купит столько же, сколько сегодня',
+      'inf.cost': 'Те же покупки будут стоить',
+      'inf.loss': 'Потеря покупательной способности',
+      'inf.h.year': 'Год',
+      'inf.h.basket': 'Цена сегодняшней корзины',
+      'inf.h.real': 'Реальная стоимость суммы'
+    },
+    en: {
+      'e.noFormula': 'The formula is missing',
+      'e.badNumber': 'Invalid number at position {pos}',
+      'e.badChar': 'Invalid character “{c}” at position {pos}',
+      'e.end': 'end of formula',
+      'e.tok': '“{v}” (position {pos})',
+      'e.expected': 'Expected “{t}” but found {d}',
+      'e.unclosed': 'Unclosed bracket opened at position {pos}',
+      'e.unknownFn': 'Unknown function “{f}”. Allowed: {list}',
+      'e.arity': 'Function {f} takes {a} argument(s), got {n}',
+      'e.unknownName': 'Unknown name “{v}”',
+      'e.unknownVar': 'Unknown variable “{v}”',
+      'e.unexpected': 'Unexpected {d}',
+      'e.extra': 'Unexpected extra input: {d}',
+      'e.notNumber': 'Value “{v}” is not a number',
+      'e.div0': 'Division by zero: the denominator is 0',
+      'e.pow': 'The power is undefined for these values',
+      'e.sqrt': 'The square root of a negative number is undefined',
+      'e.log': 'The logarithm is defined only for positive numbers',
+      'e.fnNaN': 'Function {f} is undefined for these values',
+      'e.internal': 'Internal parsing error',
+      'e.inf': 'The result is too large or undefined',
+      'e.fill': 'Fill in “{l}”',
+      'e.nan': '“{l}” must be a number',
+
+      'calc.none': 'There is no calculator for this formula.',
+      'calc.badExpr': 'The calculator formula contains an error: ',
+      'calc.result': 'Result',
+      'calc.fail': 'Could not calculate: ',
+
+      'quiz.soon': 'Questions for this topic are on their way.',
+      'quiz.progress': 'Question {i} of {n}',
+      'quiz.right': 'Correct!',
+      'quiz.wrong': 'Incorrect.',
+      'quiz.correctAnswer': 'Correct answer: ',
+      'quiz.show': 'Show result',
+      'quiz.next': 'Next question',
+      'quiz.score': 'Score: {c} of {n}',
+      'quiz.msg.all': 'Excellent, every answer is correct!',
+      'quiz.msg.good': 'Good result. Review the questions you got wrong.',
+      'quiz.msg.low': 'Reread the lesson and try again.',
+      'quiz.shark.all': 'A true shark 🦈',
+      'quiz.shark.good': 'Almost a shark. One more round!',
+      'quiz.shark.low': 'One more round and you\'re a shark',
+      'quiz.again': 'Try again',
+
+      'dep.title': 'Deposit: compound interest with top-ups',
+      'dep.P': 'Initial amount, ₸',
+      'dep.R': 'Interest rate, % per year',
+      'dep.N': 'Term, years',
+      'dep.M': 'Compounding',
+      'dep.m12': 'monthly',
+      'dep.m4': 'quarterly',
+      'dep.m1': 'yearly',
+      'dep.D': 'Monthly top-up, ₸',
+      'dep.n1': 'Without top-ups: ',
+      'dep.n2': ', where P is the initial amount, r is the annual rate (as a fraction), m is the number of compounding periods per year, n is the term in years. Interest is also earned on past interest, so the amount grows faster than with simple interest. Top-ups are made at the end of each month and start earning too. Taxes are not included.',
+      'dep.lP': 'Initial amount',
+      'dep.lR': 'Interest rate',
+      'dep.lN': 'Term',
+      'dep.lD': 'Monthly top-up',
+      'dep.eNeg': 'Amounts cannot be negative',
+      'dep.eRate': 'The rate must be between 0 and 100%',
+      'dep.eYears': 'The term must be a whole number of years from 1 to 50',
+      'dep.total': 'Total after {n}',
+      'dep.own': 'Your own money put in',
+      'dep.income': 'Interest earned',
+      'dep.h.year': 'Year',
+      'dep.h.contrib': 'Total put in',
+      'dep.h.interest': 'Interest for the year',
+      'dep.h.balance': 'Balance at year end',
+
+      'loan.title': 'Loan: annuity payment',
+      'loan.S': 'Loan amount, ₸',
+      'loan.R': 'Interest rate, % per year',
+      'loan.N': 'Term, months',
+      'loan.n1': 'An annuity is the same payment every month: ',
+      'loan.n2': ', where S is the loan amount, i is the monthly rate (annual / 12 / 100), n is the number of months. At first most of the payment goes to interest, towards the end to repaying the debt. Overpayment = A · n − S. A real bank adds fees, so check the effective annual rate (GESV) in the contract.',
+      'loan.lS': 'Loan amount',
+      'loan.lR': 'Interest rate',
+      'loan.lN': 'Term',
+      'loan.eS': 'The loan amount must be greater than zero',
+      'loan.eRate': 'The rate must be between 0 and 100%',
+      'loan.eN': 'The term must be a whole number of months from 1 to 360',
+      'loan.pay': 'Monthly payment',
+      'loan.total': 'Total you will pay',
+      'loan.over': 'Overpayment',
+      'loan.h.month': 'Month',
+      'loan.h.pay': 'Payment',
+      'loan.h.interest': 'Interest',
+      'loan.h.principal': 'Principal',
+      'loan.h.left': 'Balance',
+
+      'bud.title': 'The 50/30/20 budget',
+      'bud.I': 'Monthly income after tax, ₸',
+      'bud.n1': 'The rule splits income into three parts: ',
+      'bud.f': '50% needs · 30% wants · 20% savings',
+      'bud.n2': '. Needs are housing, food, transport, utilities and required loan payments. Wants are cafés, entertainment and purchases beyond the essentials. Savings are an emergency fund (3–6 months of expenses) and investments. It is a guideline: on a small income the share of needs is usually higher.',
+      'bud.lI': 'Income',
+      'bud.eNeg': 'Income cannot be negative',
+      'bud.needs': 'Needs (50%)',
+      'bud.wants': 'Wants (30%)',
+      'bud.save': 'Savings (20%)',
+      'bud.year': 'Savings per year',
+
+      'inf.title': 'Inflation: what your money will be worth',
+      'inf.A': 'Amount today, ₸',
+      'inf.Pi': 'Inflation, % per year',
+      'inf.N': 'In how many years',
+      'inf.n1': 'Purchasing power of the amount in n years: ',
+      'inf.n2': ', while the price of the same basket of goods will rise to ',
+      'inf.n3': ', where π is annual inflation (as a fraction). To keep savings from “melting”, their return must beat inflation.',
+      'inf.lA': 'Amount',
+      'inf.lPi': 'Inflation',
+      'inf.lN': 'Term',
+      'inf.eNeg': 'The amount cannot be negative',
+      'inf.ePi': 'Inflation must be above −100% and no more than 1000%',
+      'inf.eN': 'The term must be a whole number of years from 1 to 50',
+      'inf.buys': 'Will buy as much as today',
+      'inf.cost': 'The same purchases will cost',
+      'inf.loss': 'Loss of purchasing power',
+      'inf.h.year': 'Year',
+      'inf.h.basket': 'Price of today\'s basket',
+      'inf.h.real': 'Real value of the amount'
+    }
+  };
+
+  function tr(key, vars) {
+    var s = (I18N[lang] && I18N[lang][key] != null) ? I18N[lang][key] : (I18N.ru[key] != null ? I18N.ru[key] : key);
+    if (vars) s = s.replace(/\{(\w+)\}/g, function (m, k) { return vars[k] != null ? String(vars[k]) : m; });
+    return s;
+  }
+  function setLang(l) { lang = (l === 'en') ? 'en' : 'ru'; return lang; }
+  function getLang() { return lang; }
+  function locale() { return lang === 'en' ? 'en-US' : 'ru-RU'; }
+  function yearsLabel(n) {
+    if (lang === 'en') return n + (n === 1 ? ' year' : ' years');
+    var m10 = n % 10, m100 = n % 100;
+    return n + ' ' + ((m10 === 1 && m100 !== 11) ? 'год' : (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) ? 'года' : 'лет');
+  }
+  // Язык по умолчанию — из <html lang> или сохранённого выбора (app.js всё равно вызывает setLang).
+  try {
+    if (typeof document !== 'undefined' && document.documentElement && /^en/i.test(document.documentElement.lang)) lang = 'en';
+    else if (typeof window !== 'undefined' && window.localStorage && window.localStorage.getItem('econ1112.lang') === 'en') lang = 'en';
+  } catch (e) { /* нет доступа к хранилищу */ }
 
   /* ======================================================================
    * 1. Безопасный парсер выражений
@@ -32,7 +310,7 @@
   var IDENT_PART = /[A-Za-z0-9_Ѐ-ӿ]/;
 
   function tokenize(src) {
-    if (typeof src !== 'string') throw new ExprError('Формула не задана');
+    if (typeof src !== 'string') throw new ExprError(tr('e.noFormula'));
     var tokens = [];
     var i = 0;
     var n = src.length;
@@ -43,7 +321,7 @@
       // Число: 12, 3.5, .5, 1e-3
       if ((c >= '0' && c <= '9') || (c === '.' && /[0-9]/.test(src.charAt(i + 1)))) {
         var m = /^(\d*\.?\d+(?:[eE][+-]?\d+)?|\d+\.(?:[eE][+-]?\d+)?)/.exec(src.slice(i));
-        if (!m) throw new ExprError('Неверная запись числа в позиции ' + (i + 1));
+        if (!m) throw new ExprError(tr('e.badNumber', { pos: i + 1 }));
         tokens.push({ type: 'num', value: parseFloat(m[1]), pos: i });
         i += m[1].length;
         continue;
@@ -66,7 +344,7 @@
       if (c === '(' || c === ')') { tokens.push({ type: c, value: c, pos: i }); i++; continue; }
       if (c === ',') { tokens.push({ type: ',', value: c, pos: i }); i++; continue; }
 
-      throw new ExprError('Недопустимый символ «' + c + '» в позиции ' + (i + 1));
+      throw new ExprError(tr('e.badChar', { c: c, pos: i + 1 }));
     }
     tokens.push({ type: 'end', value: '', pos: n });
     return tokens;
@@ -92,12 +370,12 @@
     function peek() { return tokens[p]; }
     function next() { return tokens[p++]; }
     function describe(t) {
-      return t.type === 'end' ? 'конец формулы' : '«' + t.value + '» (позиция ' + (t.pos + 1) + ')';
+      return t.type === 'end' ? tr('e.end') : tr('e.tok', { v: t.value, pos: t.pos + 1 });
     }
     function expect(type) {
       var t = next();
       if (t.type !== type) {
-        throw new ExprError('Ожидалось «' + type + '», а встретилось ' + describe(t));
+        throw new ExprError(tr('e.expected', { t: type, d: describe(t) }));
       }
       return t;
     }
@@ -140,14 +418,14 @@
       if (t.type === 'num') return { k: 'num', v: t.value };
       if (t.type === '(') {
         var inner = parseExpr();
-        if (peek().type !== ')') throw new ExprError('Не закрыта скобка, открытая в позиции ' + (t.pos + 1));
+        if (peek().type !== ')') throw new ExprError(tr('e.unclosed', { pos: t.pos + 1 }));
         next();
         return inner;
       }
       if (t.type === 'id') {
         if (peek().type === '(') {
           var f = Object.prototype.hasOwnProperty.call(FUNCS, t.value) ? FUNCS[t.value] : null;
-          if (!f) throw new ExprError('Неизвестная функция «' + t.value + '». Разрешены: ' + Object.keys(FUNCS).join(', '));
+          if (!f) throw new ExprError(tr('e.unknownFn', { f: t.value, list: Object.keys(FUNCS).join(', ') }));
           next(); // (
           var args = [];
           if (peek().type !== ')') {
@@ -156,21 +434,21 @@
           }
           expect(')');
           if (args.length !== f.arity) {
-            throw new ExprError('Функция ' + t.value + ' принимает аргументов: ' + f.arity + ', передано: ' + args.length);
+            throw new ExprError(tr('e.arity', { f: t.value, a: f.arity, n: args.length }));
           }
           return { k: 'call', name: t.value, args: args };
         }
-        if (t.value.indexOf('.') !== -1) throw new ExprError('Неизвестное имя «' + t.value + '»');
+        if (t.value.indexOf('.') !== -1) throw new ExprError(tr('e.unknownName', { v: t.value }));
         if (allowed && !Object.prototype.hasOwnProperty.call(allowed, t.value)) {
-          throw new ExprError('Неизвестная переменная «' + t.value + '»');
+          throw new ExprError(tr('e.unknownVar', { v: t.value }));
         }
         return { k: 'var', name: t.value };
       }
-      throw new ExprError('Неожиданно встретилось ' + describe(t));
+      throw new ExprError(tr('e.unexpected', { d: describe(t) }));
     }
 
     var ast = parseExpr();
-    if (peek().type !== 'end') throw new ExprError('Лишний фрагмент: ' + describe(peek()));
+    if (peek().type !== 'end') throw new ExprError(tr('e.extra', { d: describe(peek()) }));
     return ast;
   }
 
@@ -179,10 +457,10 @@
       case 'num': return node.v;
       case 'var':
         if (!vars || !Object.prototype.hasOwnProperty.call(vars, node.name)) {
-          throw new ExprError('Неизвестная переменная «' + node.name + '»');
+          throw new ExprError(tr('e.unknownVar', { v: node.name }));
         }
         var v = vars[node.name];
-        if (typeof v !== 'number' || !isFinite(v)) throw new ExprError('Значение «' + node.name + '» не является числом');
+        if (typeof v !== 'number' || !isFinite(v)) throw new ExprError(tr('e.notNumber', { v: node.name }));
         return v;
       case 'neg': return -evalAst(node.a, vars);
       case 'bin': {
@@ -192,31 +470,31 @@
         if (node.op === '-') return a - b;
         if (node.op === '*') return a * b;
         if (node.op === '/') {
-          if (b === 0) throw new ExprError('Деление на ноль: знаменатель равен 0');
+          if (b === 0) throw new ExprError(tr('e.div0'));
           return a / b;
         }
         var r = Math.pow(a, b);
-        if (isNaN(r)) throw new ExprError('Степень не определена для этих значений');
+        if (isNaN(r)) throw new ExprError(tr('e.pow'));
         return r;
       }
       case 'call': {
         var args = [];
         for (var i = 0; i < node.args.length; i++) args.push(evalAst(node.args[i], vars));
-        if (node.name === 'Math.sqrt' && args[0] < 0) throw new ExprError('Корень из отрицательного числа не определён');
-        if (node.name === 'Math.log' && args[0] <= 0) throw new ExprError('Логарифм определён только для положительных чисел');
+        if (node.name === 'Math.sqrt' && args[0] < 0) throw new ExprError(tr('e.sqrt'));
+        if (node.name === 'Math.log' && args[0] <= 0) throw new ExprError(tr('e.log'));
         var res = FUNCS[node.name].fn.apply(null, args);
-        if (isNaN(res)) throw new ExprError('Функция ' + node.name + ' не определена для этих значений');
+        if (isNaN(res)) throw new ExprError(tr('e.fnNaN', { f: node.name }));
         return res;
       }
     }
-    throw new ExprError('Внутренняя ошибка разбора');
+    throw new ExprError(tr('e.internal'));
   }
 
   function compile(src, allowedVars) {
     var ast = parse(src, allowedVars);
     return function (vars) {
       var r = evalAst(ast, vars);
-      if (!isFinite(r)) throw new ExprError('Результат слишком велик или не определён');
+      if (!isFinite(r)) throw new ExprError(tr('e.inf'));
       return r;
     };
   }
@@ -243,7 +521,7 @@
   function fmt(x, digits) {
     var d = (digits === undefined) ? 2 : digits;
     try {
-      return new Intl.NumberFormat('ru-RU', { maximumFractionDigits: d, minimumFractionDigits: 0 }).format(x);
+      return new Intl.NumberFormat(locale(), { maximumFractionDigits: d, minimumFractionDigits: 0 }).format(x);
     } catch (e) {
       return String(Math.round(x * Math.pow(10, d)) / Math.pow(10, d));
     }
@@ -252,10 +530,13 @@
 
   // Разбор числа из поля: допускает пробелы и запятую как десятичный знак.
   function readNumber(raw, label) {
-    var s = String(raw == null ? '' : raw).replace(/[\s ]/g, '').replace(',', '.');
-    if (s === '') throw new ExprError('Заполните поле «' + label + '»');
+    var s = String(raw == null ? '' : raw).replace(/[\s ]/g, '');
+    // В EN «1,000,000» — разделители тысяч; иначе запятая — десятичный знак.
+    if (lang === 'en' && /^[+-]?\d{1,3}(,\d{3})+(\.\d*)?$/.test(s)) s = s.replace(/,/g, '');
+    else s = s.replace(',', '.');
+    if (s === '') throw new ExprError(tr('e.fill', { l: label }));
     if (!/^[+-]?(\d+\.?\d*|\.\d+)([eE][+-]?\d+)?$/.test(s)) {
-      throw new ExprError('В поле «' + label + '» должно быть число');
+      throw new ExprError(tr('e.nan', { l: label }));
     }
     return parseFloat(s);
   }
@@ -393,7 +674,7 @@
 
     var calc = formula && formula.calc;
     if (!calc || !Array.isArray(calc.inputs) || !calc.inputs.length || typeof calc.expr !== 'string') {
-      card.appendChild(el('div', 'ft-note', 'Для этой формулы калькулятор не предусмотрен.'));
+      card.appendChild(el('div', 'ft-note', tr('calc.none')));
       return;
     }
 
@@ -404,7 +685,7 @@
       run = compile(calc.expr, keys);
     } catch (e) {
       card.appendChild(resultBox);
-      showError(resultBox, 'Формула калькулятора записана с ошибкой: ' + e.message);
+      showError(resultBox, tr('calc.badExpr') + e.message);
       return;
     }
 
@@ -425,12 +706,12 @@
         }
         var r = run(vars);
         clear(resultBox);
-        var label = calc.resultLabel || 'Результат';
+        var label = calc.resultLabel || tr('calc.result');
         var unit = calc.resultUnit ? ' ' + calc.resultUnit : '';
         statLine(resultBox, label + ' =', fmt(r, 4) + unit, true);
       } catch (e) {
         if (e instanceof ExprError) showError(resultBox, e.message);
-        else showError(resultBox, 'Не удалось посчитать: ' + (e && e.message ? e.message : e));
+        else showError(resultBox, tr('calc.fail') + (e && e.message ? e.message : e));
       }
     }
 
@@ -453,7 +734,7 @@
       return q && typeof q.q === 'string' && Array.isArray(q.options) && q.options.length;
     }) : [];
     if (!questions.length) {
-      card.appendChild(el('div', 'ft-note', 'Вопросы к этой теме готовятся.'));
+      card.appendChild(el('div', 'ft-note', tr('quiz.soon')));
       return;
     }
 
@@ -463,7 +744,7 @@
     function showQuestion() {
       clear(card);
       var q = questions[idx];
-      card.appendChild(el('div', 'ft-quiz-progress', 'Вопрос ' + (idx + 1) + ' из ' + questions.length));
+      card.appendChild(el('div', 'ft-quiz-progress', tr('quiz.progress', { i: idx + 1, n: questions.length })));
       card.appendChild(el('p', 'ft-quiz-q', q.q));
       var opts = el('div', 'ft-options');
       card.appendChild(opts);
@@ -485,14 +766,14 @@
           else if (j === i) b.classList.add('ft-wrong');
         });
         var fb = el('div', 'ft-feedback');
-        fb.appendChild(el('strong', null, right ? 'Правильно!' : 'Неправильно.'));
+        fb.appendChild(el('strong', null, right ? tr('quiz.right') : tr('quiz.wrong')));
         if (!right && q.options[q.answer] !== undefined) {
-          fb.appendChild(el('div', null, 'Верный ответ: ' + q.options[q.answer]));
+          fb.appendChild(el('div', null, tr('quiz.correctAnswer') + q.options[q.answer]));
         }
         if (q.explain) fb.appendChild(el('div', null, q.explain));
         card.appendChild(fb);
         var last = (idx === questions.length - 1);
-        var nextBtn = el('button', 'ft-btn', last ? 'Показать результат' : 'Следующий вопрос');
+        var nextBtn = el('button', 'ft-btn', last ? tr('quiz.show') : tr('quiz.next'));
         nextBtn.type = 'button';
         nextBtn.addEventListener('click', function () {
           idx++;
@@ -505,18 +786,18 @@
 
     function showResult() {
       clear(card);
-      card.appendChild(el('div', 'ft-score', 'Результат: ' + correct + ' из ' + questions.length));
+      card.appendChild(el('div', 'ft-score', tr('quiz.score', { c: correct, n: questions.length })));
       var pct = correct / questions.length;
-      var msg = pct === 1 ? 'Отлично, все ответы верные!'
-        : pct >= 0.7 ? 'Хороший результат. Просмотрите вопросы с ошибками.'
-          : 'Стоит перечитать урок и попробовать ещё раз.';
+      var msg = pct === 1 ? tr('quiz.msg.all')
+        : pct >= 0.7 ? tr('quiz.msg.good')
+          : tr('quiz.msg.low');
       card.appendChild(el('div', 'ft-note', msg));
       var shark = el('div', 'ft-note');
-      shark.textContent = pct === 1 ? 'Настоящая акула 🦈'
-        : pct >= 0.7 ? 'Почти акула. Ещё круг!'
-          : 'Ещё круг — и ты акула';
+      shark.textContent = pct === 1 ? tr('quiz.shark.all')
+        : pct >= 0.7 ? tr('quiz.shark.good')
+          : tr('quiz.shark.low');
       card.appendChild(shark);
-      var again = el('button', 'ft-btn', 'Ещё раз');
+      var again = el('button', 'ft-btn', tr('quiz.again'));
       again.type = 'button';
       again.addEventListener('click', function () { idx = 0; correct = 0; showQuestion(); });
       card.appendChild(again);
@@ -567,28 +848,25 @@
 
   // 6.1 Депозит со сложным процентом, капитализацией и пополнением
   function depositTool(container) {
-    var t = toolCard(container, 'Депозит: сложный процент с пополнением');
-    var fP = field(t.fields, 'Начальная сумма, ₸', 500000);
-    var fR = field(t.fields, 'Ставка, % годовых', 14);
-    var fN = field(t.fields, 'Срок, лет', 5);
-    var fM = selectField(t.fields, 'Капитализация', [[12, 'ежемесячно'], [4, 'ежеквартально'], [1, 'раз в год']], 12);
-    var fD = field(t.fields, 'Пополнение в месяц, ₸', 20000);
+    var t = toolCard(container, tr('dep.title'));
+    var fP = field(t.fields, tr('dep.P'), 500000);
+    var fR = field(t.fields, tr('dep.R'), 14);
+    var fN = field(t.fields, tr('dep.N'), 5);
+    var fM = selectField(t.fields, tr('dep.M'), [[12, tr('dep.m12')], [4, tr('dep.m4')], [1, tr('dep.m1')]], 12);
+    var fD = field(t.fields, tr('dep.D'), 20000);
     note(t.card, [
-      'Без пополнений: ', { f: 'S = P · (1 + r/m)^(m·n)' },
-      ', где P — начальная сумма, r — годовая ставка (доля), m — число капитализаций в год, n — срок в годах. ',
-      'Проценты начисляются и на прошлые проценты, поэтому сумма растёт быстрее, чем при простом проценте. ',
-      'Пополнения вносятся в конце каждого месяца и тоже начинают приносить доход. Расчёт без учёта налогов.'
+      tr('dep.n1'), { f: 'S = P · (1 + r/m)^(m·n)' }, tr('dep.n2')
     ]);
 
     liveUpdate([fP, fR, fN, fM, fD], function () {
-      var P = readNumber(fP.value, 'Начальная сумма');
-      var r = readNumber(fR.value, 'Ставка') / 100;
-      var n = readNumber(fN.value, 'Срок');
+      var P = readNumber(fP.value, tr('dep.lP'));
+      var r = readNumber(fR.value, tr('dep.lR')) / 100;
+      var n = readNumber(fN.value, tr('dep.lN'));
       var m = parseInt(fM.value, 10);
-      var D = readNumber(fD.value, 'Пополнение в месяц');
-      need(P >= 0 && D >= 0, 'Суммы не могут быть отрицательными');
-      need(r >= 0 && r <= 1, 'Ставка должна быть от 0 до 100%');
-      need(n >= 1 && n <= 50 && Math.floor(n) === n, 'Срок — целое число лет от 1 до 50');
+      var D = readNumber(fD.value, tr('dep.lD'));
+      need(P >= 0 && D >= 0, tr('dep.eNeg'));
+      need(r >= 0 && r <= 1, tr('dep.eRate'));
+      need(n >= 1 && n <= 50 && Math.floor(n) === n, tr('dep.eYears'));
 
       var step = 12 / m;            // месяцев между капитализациями
       var balance = P;
@@ -608,33 +886,30 @@
         rows.push([String(y), tenge(contributed), tenge(interestYear), tenge(balance)]);
       }
       clear(t.result);
-      statLine(t.result, 'Итог через ' + n + ' лет', tenge(balance), true);
-      statLine(t.result, 'Вложено своих денег', tenge(contributed));
-      statLine(t.result, 'Доход от процентов', tenge(balance - contributed));
-      t.result.appendChild(table(['Год', 'Вложено всего', 'Проценты за год', 'Сумма на конец года'], rows));
+      statLine(t.result, tr('dep.total', { n: yearsLabel(n) }), tenge(balance), true);
+      statLine(t.result, tr('dep.own'), tenge(contributed));
+      statLine(t.result, tr('dep.income'), tenge(balance - contributed));
+      t.result.appendChild(table([tr('dep.h.year'), tr('dep.h.contrib'), tr('dep.h.interest'), tr('dep.h.balance')], rows));
     }, t.result);
   }
 
   // 6.2 Кредит: аннуитет
   function loanTool(container) {
-    var t = toolCard(container, 'Кредит: аннуитетный платёж');
-    var fS = field(t.fields, 'Сумма кредита, ₸', 1000000);
-    var fR = field(t.fields, 'Ставка, % годовых', 20);
-    var fN = field(t.fields, 'Срок, месяцев', 12);
+    var t = toolCard(container, tr('loan.title'));
+    var fS = field(t.fields, tr('loan.S'), 1000000);
+    var fR = field(t.fields, tr('loan.R'), 20);
+    var fN = field(t.fields, tr('loan.N'), 12);
     note(t.card, [
-      'Аннуитет — одинаковый платёж каждый месяц: ', { f: 'A = S · i / (1 − (1 + i)^(−n))' },
-      ', где S — сумма кредита, i — ставка за месяц (годовая / 12 / 100), n — число месяцев. ',
-      'В начале большая часть платежа уходит на проценты, к концу — на погашение долга. ',
-      'Переплата = A · n − S. Реальный банк добавляет комиссии, смотрите ГЭСВ в договоре.'
+      tr('loan.n1'), { f: 'A = S · i / (1 − (1 + i)^(−n))' }, tr('loan.n2')
     ]);
 
     liveUpdate([fS, fR, fN], function () {
-      var S = readNumber(fS.value, 'Сумма кредита');
-      var rate = readNumber(fR.value, 'Ставка');
-      var n = readNumber(fN.value, 'Срок');
-      need(S > 0, 'Сумма кредита должна быть больше нуля');
-      need(rate >= 0 && rate <= 100, 'Ставка должна быть от 0 до 100%');
-      need(n >= 1 && n <= 360 && Math.floor(n) === n, 'Срок — целое число месяцев от 1 до 360');
+      var S = readNumber(fS.value, tr('loan.lS'));
+      var rate = readNumber(fR.value, tr('loan.lR'));
+      var n = readNumber(fN.value, tr('loan.lN'));
+      need(S > 0, tr('loan.eS'));
+      need(rate >= 0 && rate <= 100, tr('loan.eRate'));
+      need(n >= 1 && n <= 360 && Math.floor(n) === n, tr('loan.eN'));
       var i = rate / 12 / 100;
       var A = i === 0 ? S / n : S * i / (1 - Math.pow(1 + i, -n));
       var balance = S;
@@ -651,29 +926,26 @@
         rows.push([String(k), tenge(pay), tenge(interest), tenge(principal), tenge(balance)]);
       }
       clear(t.result);
-      statLine(t.result, 'Ежемесячный платёж', tenge(A), true);
-      statLine(t.result, 'Всего выплатите', tenge(totalPaid));
-      statLine(t.result, 'Переплата', tenge(totalPaid - S));
-      t.result.appendChild(table(['Месяц', 'Платёж', 'Проценты', 'Основной долг', 'Остаток'], rows));
+      statLine(t.result, tr('loan.pay'), tenge(A), true);
+      statLine(t.result, tr('loan.total'), tenge(totalPaid));
+      statLine(t.result, tr('loan.over'), tenge(totalPaid - S));
+      t.result.appendChild(table([tr('loan.h.month'), tr('loan.h.pay'), tr('loan.h.interest'), tr('loan.h.principal'), tr('loan.h.left')], rows));
     }, t.result);
   }
 
   // 6.3 Бюджет 50/30/20
   function budgetTool(container) {
-    var t = toolCard(container, 'Бюджет 50/30/20');
-    var fI = field(t.fields, 'Доход в месяц после налогов, ₸', 300000);
+    var t = toolCard(container, tr('bud.title'));
+    var fI = field(t.fields, tr('bud.I'), 300000);
     note(t.card, [
-      'Правило делит доход на три части: ', { f: '50% нужды · 30% желания · 20% сбережения' },
-      '. Нужды — жильё, еда, транспорт, коммунальные услуги, обязательные платежи по кредитам. ',
-      'Желания — кафе, развлечения, покупки сверх необходимого. Сбережения — подушка безопасности (3–6 месячных расходов) и инвестиции. ',
-      'Это ориентир: при небольшом доходе доля нужд обычно выше.'
+      tr('bud.n1'), { f: tr('bud.f') }, tr('bud.n2')
     ]);
 
     liveUpdate([fI], function () {
-      var I = readNumber(fI.value, 'Доход');
-      need(I >= 0, 'Доход не может быть отрицательным');
+      var I = readNumber(fI.value, tr('bud.lI'));
+      need(I >= 0, tr('bud.eNeg'));
       clear(t.result);
-      var parts = [['Нужды (50%)', 0.5], ['Желания (30%)', 0.3], ['Сбережения (20%)', 0.2]];
+      var parts = [[tr('bud.needs'), 0.5], [tr('bud.wants'), 0.3], [tr('bud.save'), 0.2]];
       var bars = el('div', 'ft-bars');
       parts.forEach(function (p, i) {
         var b = el('div', 'ft-bar ft-bar-' + (i + 1), Math.round(p[1] * 100) + '%');
@@ -682,29 +954,27 @@
       });
       t.result.appendChild(bars);
       parts.forEach(function (p) { statLine(t.result, p[0], tenge(I * p[1])); });
-      statLine(t.result, 'Сбережения за год', tenge(I * 0.2 * 12), true);
+      statLine(t.result, tr('bud.year'), tenge(I * 0.2 * 12), true);
     }, t.result);
   }
 
   // 6.4 Инфляция
   function inflationTool(container) {
-    var t = toolCard(container, 'Инфляция: сколько будут стоить деньги');
-    var fA = field(t.fields, 'Сумма сегодня, ₸', 100000);
-    var fPi = field(t.fields, 'Инфляция, % в год', 8.5);
-    var fN = field(t.fields, 'Через сколько лет', 10);
+    var t = toolCard(container, tr('inf.title'));
+    var fA = field(t.fields, tr('inf.A'), 100000);
+    var fPi = field(t.fields, tr('inf.Pi'), 8.5);
+    var fN = field(t.fields, tr('inf.N'), 10);
     note(t.card, [
-      'Покупательная способность суммы через n лет: ', { f: 'S / (1 + π)^n' },
-      ', а цена той же корзины товаров вырастет до ', { f: 'S · (1 + π)^n' },
-      ', где π — годовая инфляция (доля). Чтобы сбережения не «таяли», их доходность должна быть выше инфляции.'
+      tr('inf.n1'), { f: 'S / (1 + π)^n' }, tr('inf.n2'), { f: 'S · (1 + π)^n' }, tr('inf.n3')
     ]);
 
     liveUpdate([fA, fPi, fN], function () {
-      var S = readNumber(fA.value, 'Сумма');
-      var pi = readNumber(fPi.value, 'Инфляция') / 100;
-      var n = readNumber(fN.value, 'Срок');
-      need(S >= 0, 'Сумма не может быть отрицательной');
-      need(pi > -1 && pi <= 10, 'Инфляция должна быть больше −100% и не больше 1000%');
-      need(n >= 1 && n <= 50 && Math.floor(n) === n, 'Срок — целое число лет от 1 до 50');
+      var S = readNumber(fA.value, tr('inf.lA'));
+      var pi = readNumber(fPi.value, tr('inf.lPi')) / 100;
+      var n = readNumber(fN.value, tr('inf.lN'));
+      need(S >= 0, tr('inf.eNeg'));
+      need(pi > -1 && pi <= 10, tr('inf.ePi'));
+      need(n >= 1 && n <= 50 && Math.floor(n) === n, tr('inf.eN'));
       var rows = [];
       for (var y = 1; y <= n; y++) {
         var k = Math.pow(1 + pi, y);
@@ -712,10 +982,10 @@
       }
       var K = Math.pow(1 + pi, n);
       clear(t.result);
-      statLine(t.result, 'Купит столько же, сколько сегодня', tenge(S / K), true);
-      statLine(t.result, 'Те же покупки будут стоить', tenge(S * K));
-      statLine(t.result, 'Потеря покупательной способности', fmt((1 - 1 / K) * 100, 1) + '%');
-      t.result.appendChild(table(['Год', 'Цена сегодняшней корзины', 'Реальная стоимость суммы'], rows));
+      statLine(t.result, tr('inf.buys'), tenge(S / K), true);
+      statLine(t.result, tr('inf.cost'), tenge(S * K));
+      statLine(t.result, tr('inf.loss'), fmt((1 - 1 / K) * 100, 1) + '%');
+      t.result.appendChild(table([tr('inf.h.year'), tr('inf.h.basket'), tr('inf.h.real')], rows));
     }, t.result);
   }
 
@@ -739,10 +1009,14 @@
     renderCalculator: renderCalculator,
     renderQuiz: renderQuiz,
     renderPersonalTools: renderPersonalTools,
+    // язык интерфейса инструментов: 'ru' (по умолчанию) или 'en'
+    setLang: setLang,
+    getLang: getLang,
     // вспомогательное: безопасное вычисление выражения (используется в самопроверке)
     evaluate: evaluate,
     ExprError: ExprError
   };
+  Object.defineProperty(root.FinTools, 'lang', { get: getLang, set: setLang, enumerable: true });
 })();
 
 /* ========================================================================
@@ -780,6 +1054,15 @@ if (typeof window === 'undefined') {
         }
       }
     });
+    // Язык: EN-сообщения и возврат к RU.
+    cases.push({ expr: 'lang' });
+    T.setLang('en');
+    try { T.evaluate('1 / 0', {}); failed++; console.log('FAIL EN: нет ошибки'); } catch (e) {
+      if (e.message.indexOf('Division by zero') === 0 && T.lang === 'en') console.log('ok   EN -> ' + e.message);
+      else { failed++; console.log('FAIL EN -> ' + e.message); }
+    }
+    T.lang = 'ru';
+    if (T.getLang() !== 'ru') { failed++; console.log('FAIL setLang ru'); }
     console.log((cases.length - failed) + '/' + cases.length + ' тестов пройдено');
     if (failed) process.exitCode = 1;
   })();

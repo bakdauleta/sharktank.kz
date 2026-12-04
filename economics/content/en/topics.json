@@ -1,0 +1,108 @@
+[
+  {
+    "id": "basics",
+    "title": "Fundamentals of Economics",
+    "grade": "11",
+    "subtopics": [
+      "Economic needs and scarcity of resources",
+      "Economic goods and factors of production",
+      "Opportunity cost and forgone benefit",
+      "Production possibilities frontier (PPF) and efficiency",
+      "Economic systems and the role of the market"
+    ],
+    "source": "Not verified against the NIS curriculum: sk.nish.edu.kz was unavailable; wording is based on the Kazakhstan state education standard (GOSO RK) and course content"
+  },
+  {
+    "id": "supply-demand",
+    "title": "Supply and Demand",
+    "grade": "11",
+    "subtopics": [
+      "Demand, the law of demand and determinants of demand",
+      "Supply, the law of supply and determinants of supply",
+      "Market equilibrium, surplus and shortage",
+      "Price elasticity of demand and supply",
+      "Effects of taxes and subsidies on market equilibrium"
+    ],
+    "source": "Not verified against the NIS curriculum: sk.nish.edu.kz was unavailable; wording is based on the Kazakhstan state education standard (GOSO RK) and course content"
+  },
+  {
+    "id": "firm",
+    "title": "The Firm: Costs, Revenue, Profit",
+    "grade": "11",
+    "subtopics": [
+      "Economic and accounting costs",
+      "Fixed, variable and marginal costs",
+      "Revenue: total, average and marginal",
+      "Profit and the condition for profit maximization",
+      "Choosing the firm's output level"
+    ],
+    "source": "Not verified against the NIS curriculum: sk.nish.edu.kz was unavailable; wording is based on the Kazakhstan state education standard (GOSO RK) and course content"
+  },
+  {
+    "id": "markets",
+    "title": "Market Structures",
+    "grade": "11",
+    "subtopics": [
+      "Perfect competition and its conditions",
+      "Monopoly: barriers to entry and market power",
+      "Monopolistic competition",
+      "Oligopoly and strategic interaction between firms",
+      "Competition policy and market regulation"
+    ],
+    "source": "Not verified against the NIS curriculum: sk.nish.edu.kz was unavailable; wording is based on the Kazakhstan state education standard (GOSO RK) and course content"
+  },
+  {
+    "id": "money-banks",
+    "title": "Money and Banking",
+    "grade": "12",
+    "subtopics": [
+      "Functions of money and the money supply",
+      "Inflation: causes, types and measurement",
+      "Simple and compound interest, discounting",
+      "The banking system, deposits and loans",
+      "The money multiplier and the role of the central bank"
+    ],
+    "source": "Reference: NIS summative assessment tasks in economics, Grade 12 (2016), https://www.nis.edu.kz/storage/files/01JRJBVMXA79XTCSY5ZF1GEP8K.pdf. The PDF text could not be extracted; learning-objective wording is not verified"
+  },
+  {
+    "id": "macro",
+    "title": "Macroeconomics",
+    "grade": "12",
+    "subtopics": [
+      "GDP: calculation methods and indicators",
+      "Unemployment: types and measurement",
+      "Inflation and unemployment: the Phillips curve",
+      "Aggregate demand and aggregate supply",
+      "Government fiscal policy",
+      "Monetary policy and the role of the National Bank of Kazakhstan"
+    ],
+    "source": "Reference: NIS summative assessment tasks in economics, Grade 12 (2016), https://www.nis.edu.kz/storage/files/01JRJBVMXA79XTCSY5ZF1GEP8K.pdf. The PDF text could not be extracted; learning-objective wording is not verified"
+  },
+  {
+    "id": "trade",
+    "title": "International Trade and Exchange Rates",
+    "grade": "12",
+    "subtopics": [
+      "Absolute and comparative advantage",
+      "Exports, imports and the trade balance",
+      "Exchange rates: nominal and real",
+      "Factors affecting the exchange rate",
+      "Trade policy: tariffs, quotas and economic openness"
+    ],
+    "source": "Not verified against the NIS curriculum: sk.nish.edu.kz was unavailable; wording is based on the Kazakhstan state education standard (GOSO RK) and course content"
+  },
+  {
+    "id": "personal",
+    "title": "Personal Finance",
+    "grade": "12",
+    "subtopics": [
+      "Personal budget and the 50/30/20 rule",
+      "Taxes in the Republic of Kazakhstan: personal income tax, VAT, mandatory pension contributions, mandatory health insurance",
+      "Savings, deposits and investments",
+      "Loans, annuity payments and overpayment",
+      "Risk and return on investments, diversification",
+      "Financial planning and protection from fraud"
+    ],
+    "source": "Not verified against the NIS curriculum: sk.nish.edu.kz was unavailable; wording is based on the Kazakhstan state education standard (GOSO RK) and course content"
+  }
+]
