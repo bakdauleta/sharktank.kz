@@ -119,8 +119,32 @@
         "text": "The equilibrium price is the price at which the quantity buyers want to buy equals the quantity sellers want to sell. On the graph, it is the point where the demand and supply curves intersect.\n\nIf the price is above equilibrium, a surplus appears: sellers cannot sell everything and have to cut the price. If it is below, a shortage appears: buyers are ready to pay more, and the price rises. For example, in watermelon season supply is huge and the price falls. Out of season, supply is small and the price is higher.\n\nWhen demand rises and supply stays the same, both price and quantity rise. When supply falls, for example because of a poor harvest, the price rises and the quantity falls. The market adjusts itself until it finds a balance."
       },
       {
+        "heading": "What shifts supply",
+        "text": "Supply, like demand, depends on more than price. If the price of the good itself changes, we simply move along the supply curve. If something else changes, the whole curve shifts: at the same price sellers are ready to offer more (right) or less (left).\n\nWhat shifts the supply curve:\n\n— Resource prices and costs. Feed, fuel or rent got more expensive, and a farmer cannot profitably sell at the old price: supply falls (left). Resources got cheaper: supply rises.\n\n— Technology. Greenhouses and new machines cut costs, so supply rises.\n\n— Taxes and subsidies. A tax on the seller raises the seller's costs, so supply falls. A subsidy does the opposite.\n\n— Number of sellers. New shops opened: there is more of the good on the market, the curve moves right.\n\n— Expectations. If a farmer expects the wheat price to rise, he may hold back part of the harvest, and supply today falls.\n\n— Weather for agriculture. Drought or hail shrink the harvest, a good year increases it.\n\nThe rule is the same as for demand: the good's own price moves the point along the curve (\"quantity supplied\" changed), while any other factor shifts the curve (\"supply\" changed). The response of supply to price can be measured too: Es = %ΔQs / %ΔP. It is positive, because when the price rises, sellers offer more."
+      },
+      {
+        "heading": "When both demand and supply shift",
+        "text": "In real life, many things change at once. Then one of the two results, price or quantity, has a clear direction, while the other depends on which shift is stronger.\n\nHypothetical example: a potato market, Qd = 100 − 2P, Qs = 20 + 3P, price P in thousand tenge per sack. At first P* = 16 and Q* = 68 sacks.\n\n1. Demand rises, supply rises. Quantity surely rises, price is uncertain. If Qd = 120 − 2P and Qs = 60 + 3P, then P* = 12 and Q* = 96: the price fell. If Qs = 30 + 3P, then P* = 18 and Q* = 84: the price rose.\n\n2. Demand rises, supply falls. Price surely rises, quantity is uncertain. If Qd = 120 − 2P and Qs = 10 + 3P, then P* = 22 and Q* = 76: quantity rose. If Qs = −40 + 3P, then P* = 32 and Q* = 56: quantity fell.\n\n3. Demand falls, supply rises. Price surely falls, quantity is uncertain. If Qd = 80 − 2P and Qs = 40 + 3P, then P* = 8 and Q* = 64: quantity fell. If Qs = 60 + 3P, then P* = 4 and Q* = 72: quantity rose.\n\n4. Demand falls, supply falls. Quantity surely falls, price is uncertain. If Qd = 60 − 2P and Qs = 0 + 3P, then P* = 12 and Q* = 36: the price fell. If Qs = −30 + 3P, then P* = 18 and Q* = 24: the price rose.\n\nRemember: when both curves move the same way along the quantity axis (both right or both left), the quantity is certain. When they push the price the same way (demand right and supply left, or the reverse), the price is certain. The rest depends on the size of the shifts."
+      },
+      {
         "heading": "Elasticity: how sensitive demand is",
-        "text": "Price elasticity of demand shows by how many percent demand changes when the price changes by 1 percent. The formula: Ed = (%ΔQ) / (%ΔP).\n\nIf the absolute value of Ed is greater than 1, demand is elastic: people react strongly to price. This is typical for goods that are easy to replace or can be done without, for example cafes and entertainment. If it is less than 1, demand is inelastic: bread, medicine and gasoline are always needed, and even when the price rises they are bought in almost the same amounts.\n\nFor example, the price of coffee rose by 10 percent and sales fell by 20. Then Ed equals 2, so demand is elastic. For a seller this means that raising the price will reduce revenue, and for the government it means that a tax on such a good will cut sales more sharply."
+        "text": "Price elasticity of demand shows by how many percent demand changes when the price changes by 1 percent. The formula: Ed = (%ΔQ) / (%ΔP).\n\nIf the absolute value of Ed is greater than 1, demand is elastic: people react strongly to price. This is typical for goods that are easy to replace or can be done without, for example cafes and entertainment. If it is less than 1, demand is inelastic: bread, medicine and gasoline are always needed, and even when the price rises they are bought in almost the same amounts.\n\nFor example, the price of coffee rose by 10 percent and sales fell by 20. Then Ed = −20 / 10 = −2, absolute value 2, so demand is elastic. For a seller this means that raising the price will reduce revenue, and for the government it means that a tax on such a good will cut sales more sharply."
+      },
+      {
+        "heading": "Why Ed is negative and why we use the absolute value",
+        "text": "By the law of demand, price and quantity move in opposite directions: price up, demand down. So %ΔQ and %ΔP have opposite signs, and Ed is almost always negative. For example, coffee rose by 10 percent, sales fell by 20: Ed = −20 / 10 = −2.\n\nThe minus sign simply says \"demand falls when the price rises\", which we already know from the law of demand. To compare how strongly different goods react, we take the absolute value |Ed|: 2 means a reaction twice as strong as the price change. That is why all the rules (\"above 1\", \"below 1\") are written for |Ed|. If the calculator gives −0.5, it means |Ed| = 0.5, demand is inelastic."
+      },
+      {
+        "heading": "Elasticity and revenue",
+        "text": "Revenue = P × Q: the price times the quantity sold. When the price changes, revenue depends on which is stronger: the price rise or the drop in sales.\n\nThe rule:\n\n— |Ed| > 1 (elastic demand): a price cut raises revenue, a price rise lowers it.\n\n— |Ed| < 1 (inelastic demand): a price rise raises revenue, a price cut lowers it.\n\n— |Ed| = 1: revenue does not change.\n\nExample 1 (elastic demand): takeaway coffee. The price rose from 1,000 to 1,250 tenge, daily sales fell from 400 to 280 cups.\n\nStep 1. %ΔP = (1,250 − 1,000) / 1,000 = +25%.\n\nStep 2. %ΔQ = (280 − 400) / 400 = −30%.\n\nStep 3. Ed = −30 / 25 = −1.2, |Ed| = 1.2 > 1.\n\nStep 4. Revenue was 1,000 × 400 = 400,000 tenge, now 1,250 × 280 = 350,000 tenge. They raised the price and lost revenue, so a price cut would have raised it.\n\nExample 2 (inelastic demand): bread. The price rose from 200 to 240 tenge, sales fell from 1,000 to 950 loaves.\n\nStep 1. %ΔP = (240 − 200) / 200 = +20%.\n\nStep 2. %ΔQ = (950 − 1,000) / 1,000 = −5%.\n\nStep 3. Ed = −5 / 20 = −0.25, |Ed| = 0.25 < 1.\n\nStep 4. Revenue was 200 × 1,000 = 200,000 tenge, now 240 × 950 = 228,000 tenge. The price rose more than sales fell, so revenue grew."
+      },
+      {
+        "heading": "Income elasticity and cross elasticity",
+        "text": "Income elasticity: Ei = %ΔQ / %ΔI. It shows how demand reacts to a rise in income.\n\n— Ei > 1: a luxury good (demand grows faster than income).\n\n— 0 < Ei < 1: a normal necessity.\n\n— Ei < 0: an inferior good: when income rises, people buy less of it.\n\nExample: a family's income rose from 300,000 to 360,000 tenge a month, that is (360,000 − 300,000) / 300,000 = +20%. Restaurant visits rose from 10 to 13 a month: %ΔQ = (13 − 10) / 10 = +30%. Ei = 30 / 20 = 1.5 > 1, so for this family a restaurant is a luxury. Instant noodles fell from 20 to 17 packs: %ΔQ = (17 − 20) / 20 = −15%, Ei = −15 / 20 = −0.75 < 0, an inferior good.\n\nCross elasticity: Exy = %ΔQx / %ΔPy. It shows how demand for good X reacts to the price of good Y.\n\n— Exy > 0: substitutes (one got pricier, people take more of the other).\n\n— Exy < 0: complements (one got pricier, people buy less of the second one too).\n\n— Exy = 0: the goods are unrelated.\n\nExample: tea rose from 800 to 1,000 tenge, that is (1,000 − 800) / 800 = +25%. Demand for coffee rose from 200 to 230 cups: %ΔQ = (230 − 200) / 200 = +15%. Exy = 15 / 25 = 0.6 > 0, so tea and coffee are substitutes. If printers got 20 percent pricier and demand for cartridges fell by 12 percent, Exy = −12 / 20 = −0.6 < 0, so they are complements."
+      },
+      {
+        "heading": "Taxes and subsidies: who pays",
+        "text": "An excise or a tax that the seller pays on each unit raises the seller's costs, and the supply curve shifts up (left): for any quantity, the seller needs a price higher by the amount of the tax. A subsidy shifts supply the other way, to the right, and the price falls.\n\nHypothetical example: a potato market, Qd = 100 − 2P, Qs = 20 + 3P, price in thousand tenge. A tax of 5 thousand tenge per sack is introduced, paid by the seller to the state. Now the seller keeps P − 5, so Qs = 20 + 3(P − 5) = 5 + 3P. Equilibrium: 100 − 2P = 5 + 3P, P* = 19, Q* = 62. Before it was 16 and 68.\n\nThe buyer pays 19 instead of 16, which is 3 more. The seller receives 19 − 5 = 14 instead of 16, which is 2 less. Of the 5 thousand tax, the buyer took 3 and the seller 2.\n\nWho carries more depends on elasticity. The side that finds it harder to leave the market, that is, the less elastic side, pays more. If demand is inelastic (gasoline, medicine), almost the whole tax lands on buyers. If demand is elastic, buyers simply walk away, and sellers pay more."
       },
       {
         "heading": "SharkLab breakdown",
@@ -155,6 +179,22 @@
       {
         "term": "Substitute goods",
         "def": "Goods that can be used in place of each other, for example tea and coffee."
+      },
+      {
+        "term": "Curve shift",
+        "def": "A change of the whole demand or supply curve caused by a factor other than the good's own price. A price change moves the point along the curve."
+      },
+      {
+        "term": "Revenue",
+        "def": "Price times quantity sold: P × Q."
+      },
+      {
+        "term": "Inferior good",
+        "def": "A good whose demand falls when income rises (Ei < 0)."
+      },
+      {
+        "term": "Tax burden",
+        "def": "The share of a tax actually paid by buyers or sellers; the less elastic side pays more."
       }
     ],
     "quiz": [
@@ -212,6 +252,39 @@
         ],
         "answer": 0,
         "explain": "Bread is a necessity with no close substitutes, so it is bought almost regardless of price."
+      },
+      {
+        "q": "Demand for potatoes rose, and because of a drought supply fell. What definitely happens to price and quantity?",
+        "options": [
+          "Price rises, and what happens to quantity depends on the size of the shifts",
+          "Price falls, quantity rises",
+          "Quantity rises, and what happens to price depends on the size of the shifts",
+          "Both price and quantity definitely rise"
+        ],
+        "answer": 0,
+        "explain": "Rising demand and falling supply both push the price up, so the price definitely rises. Quantity rises with demand and falls with lower supply, so the result depends on which shift is stronger."
+      },
+      {
+        "q": "The price of a good fell from 400 to 360 tenge, and sales rose from 100 to 125 units. What happened to revenue and why?",
+        "options": [
+          "Revenue fell because the price went down",
+          "Revenue did not change",
+          "Revenue rose: from 40,000 to 45,000 tenge, demand is elastic (|Ed| = 2.5)",
+          "Revenue rose, demand is inelastic (|Ed| = 0.4)"
+        ],
+        "answer": 2,
+        "explain": "%ΔP = −40/400 = −10%, %ΔQ = 25/100 = +25%, |Ed| = 25/10 = 2.5 > 1. With elastic demand, a price cut raises revenue: P × Q went from 400 × 100 = 40,000 to 360 × 125 = 45,000 tenge."
+      },
+      {
+        "q": "Income rose by 10 percent, and demand for instant noodles fell by 5. What is Ei and what kind of good is it?",
+        "options": [
+          "Ei = 0.5, a normal good",
+          "Ei = −0.5, an inferior good",
+          "Ei = −2, a luxury good",
+          "Ei = 2, a luxury good"
+        ],
+        "answer": 1,
+        "explain": "Ei = −5 / 10 = −0.5. A negative Ei means that when income rises the good is bought less: it is inferior."
       }
     ]
   },
